@@ -1,0 +1,122 @@
+{
+  "previous_archive": "zero_s_uniform_lean_head_selector_20261209.zip",
+  "previous_archive_sha256": "5ecc94e5eb07bb15c0a82ef86bf192ebae53354644d04f8b05eaaabb5c4cd2e5",
+  "previous_snapshot_files": 166,
+  "current_snapshot_files": 183,
+  "current_snapshot_sha256": "755b26f5a5c9145df642600d77c02f123251610045962f40a42a9f9ea69e74f1",
+  "added": [
+    {
+      "path": "Checks/AuxiliaryProductEmbedding.lean",
+      "sha256": "aedac454ed00116e6d1f247e58b0d33f6deb6af6f1e1c0ab75d13a8b17911fe0"
+    },
+    {
+      "path": "Checks/Characterization.lean",
+      "sha256": "90b565104be526c26825891e831b9b6dee3721b816d2d263e0e8b93280f2ecb2"
+    },
+    {
+      "path": "Checks/NativeProductSelection.lean",
+      "sha256": "41f5a2e7159e5a7c2adca37a00733803c9f492cfb05b4c911bbfc88aa71f7013"
+    },
+    {
+      "path": "GeneralUniformTuran/AllInputCompletions.lean",
+      "sha256": "a9c6258b4d0ffeb2a4e16f1a84ef6c8bc2aee6714e9f457ea0a6675577b28e3d"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryCompletion.lean",
+      "sha256": "42c5b7e370f610ac947d300bebfa25ee8c84fd5b906057a4feb428a87f9ae722"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryExposure.lean",
+      "sha256": "e50cf940738671e868d04be89cd4591da1c747a39abd88889c789f443a8b280e"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryNativeCompletion.lean",
+      "sha256": "6d07a18cfe43784cb1fcae71537d3305bd474f745982aae3e77d5d985e7395c0"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryPatterns.lean",
+      "sha256": "7792e73e1c317ff4c2a93005a96c8db63a8be559f8ce3437e7beaedb5ee434b9"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryPrefix.lean",
+      "sha256": "789b809e2bac58ca1c9acc9b43b237c221904e3cb1ee233f0355bb242c7c70dd"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryProductEmbedding.lean",
+      "sha256": "01b72584276adccc4a0856fad75a6308b71957367849bd3397834eacba9b86b1"
+    },
+    {
+      "path": "GeneralUniformTuran/AuxiliaryStageSelection.lean",
+      "sha256": "18ddc5be2397533296bbd66508d2375970327be654073028610cdea42eec1227"
+    },
+    {
+      "path": "GeneralUniformTuran/Characterization.lean",
+      "sha256": "0e66ab93aaa73e63430d470eb95ac1dc7b16f3430aa63acf02e6e3972b7d49b0"
+    },
+    {
+      "path": "GeneralUniformTuran/FrozenHeadLaw.lean",
+      "sha256": "17410ce810ac82a724f4dee6b8417315a0184a5568c9f3cb1287aecb78d0710a"
+    },
+    {
+      "path": "GeneralUniformTuran/LayeredProductEmbedding.lean",
+      "sha256": "4ac4f8ba7cfa471be186f6f2a7a4dfe75b8e4e4a4245edddb769b95a783d654c"
+    },
+    {
+      "path": "GeneralUniformTuran/NativeProductSelection.lean",
+      "sha256": "f9d1837e647720e86487e06c26450387795989a87acd2b84101cfc5acbbcaf24"
+    },
+    {
+      "path": "GeneralUniformTuran/NativeSufficiency.lean",
+      "sha256": "7f440ff9cd15e6ac24b9af4562430f04a8b0f988824905d61be8c790554f0547"
+    },
+    {
+      "path": "GeneralUniformTuran/NativeSufficiencyParameters.lean",
+      "sha256": "cca51410ae21696076ef4cb321621bd164ad3ebb630dc26e233d6d9f6008177a"
+    }
+  ],
+  "changed": [
+    {
+      "path": "Checks.lean",
+      "before_sha256": "2a0b687043f7ec259eb80f5674cd36f4fd85ec81cac955f04ab284259c52794b",
+      "after_sha256": "cc41324434d411126e40047b0c74bfb7a65ad0da8f59d462ddef39e083eae6a7",
+      "lean_change_only_in_comments_or_whitespace": false
+    },
+    {
+      "path": "Checks/Axioms.lean",
+      "before_sha256": "93903c9dd27a50dcc5ff414d0c97f86661fdf8530efafe01e8be463ce9a5f69c",
+      "after_sha256": "9d57eb148816b9d6fcbe37e38bab73b7f13726ce9702a7e6fe727f1f385b7c48",
+      "lean_change_only_in_comments_or_whitespace": false
+    },
+    {
+      "path": "GeneralUniformTuran.lean",
+      "before_sha256": "afbba0b55486b71c33da01cafd6b2d5cd4dce0fe7bd0a8ec2ddc9bd71bab033b",
+      "after_sha256": "cc480519ee2eb2ebcc1e49fb236278b5d7474a2b9ef43ac4f2500ff57fb8fea8",
+      "lean_change_only_in_comments_or_whitespace": false
+    },
+    {
+      "path": "GeneralUniformTuran/MixedRankRealization.lean",
+      "before_sha256": "8d301676b05b52e929a3d03f6507d051d36a1a6120e04a7e11361e2a4cb6c2b7",
+      "after_sha256": "9dc14b64435b919b1b796c0b3083725fabc6c13795fc88e68519d5c6436558eb",
+      "lean_change_only_in_comments_or_whitespace": true
+    },
+    {
+      "path": "GeneralUniformTuran/Targets.lean",
+      "before_sha256": "e0227863ac4a357cd514502546b532bc80331a3487f2616f173abe6e7a2b3caf",
+      "after_sha256": "5259a5c4cd5f963fc0b1f51033036658da0fa9ddc251c6a9d99c40dddef3e546",
+      "lean_change_only_in_comments_or_whitespace": true
+    },
+    {
+      "path": "scripts/mathlib-imports.txt",
+      "before_sha256": "aa36595983741e68bef997717e271cf5d23d992b0431fb0d4819f758ff7f732a",
+      "after_sha256": "943880c0c1c0497825509d5690d55d167c0b837269c68fddb7a0024cae327528",
+      "lean_change_only_in_comments_or_whitespace": false
+    },
+    {
+      "path": "scripts/verify.py",
+      "before_sha256": "10b380e69cd8bc11f6a06bf26dce03548b4e1db4fded77e7f0dd73787ae738b4",
+      "after_sha256": "12f8e80a0cbf0c25e44d473bfb4facca3250c6691547de887b0d7a6460163d69",
+      "lean_change_only_in_comments_or_whitespace": false
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,26 @@
+'GeneralUniformTuran.MixedRankAlphabet.finitePalette_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankAlphabet.commonPalette_uniform_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankHost.graph_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.MixedRankHost.graph_isFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.MixedRankHost.mem_graph_tupleImage_of_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GeneralUniformTuran.MixedRankAlphabet.finitePalette_completion {r : ℕ} (P : GeneralUniformTuran.FiniteFacePalette r)
+  (masks : Set (Finset (GeneralUniformTuran.ProperCoordinate r))) (hP : P.palette.HasPositiveCompletion masks)
+  (I : Finset (GeneralUniformTuran.ProperCoordinate r)) (hI : I ∈ masks)
+  (a : GeneralUniformTuran.ProperCoordinate r → GeneralUniformTuran.MixedRankAlphabet.Alphabet P) :
+  ∃ b ∈ (GeneralUniformTuran.MixedRankAlphabet.finitePalette P).tuples, ∀ A ∈ I, b A = a A
+GeneralUniformTuran.MixedRankHost.graph_admits {r n : ℕ} (P : GeneralUniformTuran.FiniteFacePalette r)
+  (color : Finset (Fin n) → GeneralUniformTuran.MixedRankAlphabet.Alphabet P) :
+  (GeneralUniformTuran.faceArray
+        (GeneralUniformTuran.MixedRankHost.graph (GeneralUniformTuran.MixedRankAlphabet.finitePalette P) color)).Admits
+    P.palette
+GeneralUniformTuran.MixedRankHost.mem_graph_tupleImage_of_strictMono.{u_1} {r n : ℕ} {C : Type u_1} [Fintype C]
+  [Nonempty C] (P : GeneralUniformTuran.FinitePalette (GeneralUniformTuran.ProperCoordinate r) C)
+  (color : Finset (Fin n) → C) (x : Fin r ↪ Fin n) (hx : StrictMono ⇑x) :
+  UniformTuran.tupleImage x ∈ (GeneralUniformTuran.MixedRankHost.graph P color).edges ↔
+    GeneralUniformTuran.MixedRankHost.pattern color ⇑x ∈ P.tuples

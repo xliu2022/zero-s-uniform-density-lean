@@ -1,0 +1,3 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)

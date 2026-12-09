@@ -1,0 +1,9 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+'GeneralUniformTuran.NativeSufficiency.faceLayered_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.NativeSufficiency.density_eq_zero_of_faceLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.density_zero_iff_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.localCharacterization' depends on axioms: [propext, Classical.choice, Quot.sound]

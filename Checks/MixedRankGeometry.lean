@@ -1,0 +1,11 @@
+module
+
+import GeneralUniformTuran.MixedRankGeometry
+
+#check GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le
+#check GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces
+#check GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen
+
+#print axioms GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le
+#print axioms GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces
+#print axioms GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen

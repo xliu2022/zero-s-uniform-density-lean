@@ -1,0 +1,4 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+✔ [1610/1611] Built GeneralUniformTuran.FiniteWalks (636ms)
+Build completed successfully (1611 jobs).

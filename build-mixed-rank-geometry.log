@@ -1,0 +1,4 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+✔ [6381/6382] Built GeneralUniformTuran.MixedRankGeometry (1.4s)
+Build completed successfully (6382 jobs).

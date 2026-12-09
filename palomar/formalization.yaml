@@ -1,0 +1,87 @@
+version: "v0.4"
+
+project:
+  name: "Zero Turán density under general uniformity conditions"
+  description: >-
+    For each r ≥ 2 and every family S of proper coordinate tests, a finite
+    r-uniform hypergraph with at least one edge has zero S-uniform Turán
+    density exactly when its actual proper faces admit a layering. The
+    density is the supremum over arbitrarily large forbidden-free hosts.
+    A layering consists of a vertex order, labels on shared faces, and an
+    order of the distinct edge patterns satisfying three freshness conditions.
+  authors: ["Heng Li", "Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C65", "05C35"]
+
+sources:
+  - title: "Zero Turán density under general uniformity conditions"
+    authors: ["Heng Li", "Xizhi Liu"]
+    type: manuscript
+    relationship: formalizes
+    location: "9 December 2026 manuscript, Section 1, Theorem 1.1 (page 2) and Appendix A."
+    note: >-
+      The 28-page release PDF has SHA-256
+      a18f38acc082f84b5561350e88109d4f65bc44d029abea3ad05c7b6906a7b8b7.
+      The definition immediately above Theorem 1.1 specifies (F1)–(F3).
+
+related_formalizations:
+  - id: "https://github.com/xliu2022/uniform-turan-zero-density-lean/tree/8d5cee317e7b805956f8c64131c1c38ebb0ad344"
+    relationship: builds-on
+    note: >-
+      Supplies finite hypergraphs, regularity, counting and probability lemmas.
+      The submission includes its mathematical library with two Lean 4.36 tactic edits.
+  - id: "On possible Turán densities under general uniformity conditions, Stage 10 (v0.10.0)"
+    relationship: builds-on
+    note: >-
+      Twenty-one modules from the earlier survey development are used here.
+      Their source paths and hashes are in docs/survey-copied-source-manifest.json.
+  - id: "https://github.com/gdahia/DensityHalesJewett/tree/3c6da9d0aadb653d44410ead321f86ca1e2b5b57"
+    relationship: builds-on
+    note: >-
+      The position selector uses the density Hales–Jewett theorem from this
+      fixed dependency and its pinned ShelahHalesJewett dependency.
+
+status:
+  scope: >-
+    The compared declaration proves both implications of Theorem 1.1. Its
+    hypotheses include proper coordinate tests and a forbidden hypergraph
+    with an edge. The finite-family corollary, NP statement, explicit palette
+    bound and explicit random-realization rate have paper proofs and lie
+    outside the compared claim.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        The project records ChatGPT assistance with the Lean code and proofs.
+        OpenAI Codex prepared the independent statement, the Solution adapter,
+        the build layout and the release checks.
+
+fidelity:
+  divergences: >-
+    The finite vertex set is Fin n, so a permutation represents its order.
+    Labels are pairs of a face size and a natural number. Only finitely many
+    are used on a finite graph. The statement specializes the native forbidden-family
+    supremum to one graph and expands freeness as the absence of an injective copy.
+
+review:
+  status: self-assessed
+  notes: >-
+    The manuscript release includes definition and theorem correspondence tables.
+    The archived Lean check prints the main theorem's transitive axioms and checks
+    the expanded finite-host quantifiers. This describes the project's own review.
+
+alignment:
+  namespace: ZeroSUniformDensity
+  statements:
+    - source: "Theorem 1.1"
+      lean: ZeroSUniformDensity.characterization
+      module: ZeroSSolution
+      status: proved

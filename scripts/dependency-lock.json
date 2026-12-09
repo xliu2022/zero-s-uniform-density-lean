@@ -1,0 +1,60 @@
+{
+  "allowed_dependency_patch": {
+    "file": "patches/uniformTuran-lean4.36.patch",
+    "package": "uniformTuran",
+    "sha256": "833c71da033f9ad4ee67d8f98a982723b02104d6d41cbe65f77688739340c9d8"
+  },
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "4.36.0",
+  "packages": {
+    "Cli": {
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "url": "https://github.com/leanprover/lean4-cli"
+    },
+    "DensityHalesJewett": {
+      "rev": "3c6da9d0aadb653d44410ead321f86ca1e2b5b57",
+      "url": "https://github.com/gdahia/DensityHalesJewett.git"
+    },
+    "LeanSearchClient": {
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    "Qq": {
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    "ShelahHalesJewett": {
+      "rev": "ff6a03d77a4933514d47e7dac3f5a631493508e3",
+      "url": "https://github.com/gdahia/ShelahHalesJewett"
+    },
+    "aesop": {
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    "batteries": {
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    "importGraph": {
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    "mathlib": {
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "plausible": {
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    "proofwidgets": {
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    "uniformTuran": {
+      "rev": "8d5cee317e7b805956f8c64131c1c38ebb0ad344",
+      "url": "https://github.com/xliu2022/uniform-turan-zero-density-lean.git"
+    }
+  }
+}

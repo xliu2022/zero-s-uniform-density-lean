@@ -1,0 +1,17 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+GeneralUniformTuran.TypedPalette.completionFraction_pos_iff.{uC, uK, uT} {C : Type uC} {K : Type uK} {Θ : Type uT}
+  {coordType : C → Θ} {colorType : K → Θ} [Fintype C] [Fintype K]
+  (P : GeneralUniformTuran.TypedPalette coordType colorType) {I : Finset C}
+  (a : GeneralUniformTuran.TypedInput coordType colorType I) :
+  0 < P.completionFraction a ↔ ∃ b ∈ P.allowed, ∀ (i : ↥I), b ↑i = a.color i
+GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction.{uC, uK, uT} {C : Type uC} {K : Type uK}
+  {Θ : Type uT} {coordType : C → Θ} {colorType : K → Θ} [Fintype C] [Fintype K]
+  (P : GeneralUniformTuran.TypedPalette coordType colorType) (masks : Set (Finset C))
+  (hcolors : Function.Surjective colorType) :
+  P.HasPositiveCompletion masks ↔
+    ∃ δ, 0 < δ ∧ ∀ I ∈ masks, ∀ (a : GeneralUniformTuran.TypedInput coordType colorType I), δ ≤ P.completionFraction a
+'GeneralUniformTuran.TypedPalette.completionFraction_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

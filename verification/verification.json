@@ -1,0 +1,686 @@
+{
+  "axiom_audit": {
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "counts": {
+      "DensityHalesJewett": 185,
+      "GeneralUniformTuran": 3095,
+      "ShelahHalesJewett": 18,
+      "UniformTuran": 3324
+    },
+    "method": "source-module provenance, including private declarations",
+    "total": 6622
+  },
+  "commands": [
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log": "toolchain.log",
+      "seconds": 0.818
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "build",
+        "GeneralUniformTuran",
+        "Checks"
+      ],
+      "exit_code": 0,
+      "log": "build.log",
+      "seconds": 7.585
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/ApproximateSplitting.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/ApproximateSplitting.log",
+      "seconds": 2.177
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/AuxiliaryProductEmbedding.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/AuxiliaryProductEmbedding.log",
+      "seconds": 1.972
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/Characterization.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/Characterization.log",
+      "seconds": 2.125
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/CloneMerging.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/CloneMerging.log",
+      "seconds": 1.922
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/CloneSelector.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/CloneSelector.log",
+      "seconds": 1.873
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/ColoredLawCanonization.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/ColoredLawCanonization.log",
+      "seconds": 1.868
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/ColoredSelector.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/ColoredSelector.log",
+      "seconds": 1.875
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/FiniteCore.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/FiniteCore.log",
+      "seconds": 1.82
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/FinitePalette.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/FinitePalette.log",
+      "seconds": 1.324
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/FiniteWalks.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/FiniteWalks.log",
+      "seconds": 1.119
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/GlobalFaceProduct.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/GlobalFaceProduct.log",
+      "seconds": 2.119
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/HeadSelector.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/HeadSelector.log",
+      "seconds": 1.87
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/IntervalReplication.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/IntervalReplication.log",
+      "seconds": 1.877
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/InverseSplittingStep.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/InverseSplittingStep.log",
+      "seconds": 1.971
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/MixedRankGeometry.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/MixedRankGeometry.log",
+      "seconds": 2.129
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/MixedRankRealization.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/MixedRankRealization.log",
+      "seconds": 2.036
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/NativeAddressBridge.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/NativeAddressBridge.log",
+      "seconds": 2.283
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/NativeProductSelection.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/NativeProductSelection.log",
+      "seconds": 1.933
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/OrderedColoredRamsey.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/OrderedColoredRamsey.log",
+      "seconds": 1.871
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/PositionSelector.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/PositionSelector.log",
+      "seconds": 2.172
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/Statements.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/Statements.log",
+      "seconds": 2.02
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/SufficiencyIngredients.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/SufficiencyIngredients.log",
+      "seconds": 2.684
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/UpstreamDependencies.lean"
+      ],
+      "exit_code": 0,
+      "log": "checks/UpstreamDependencies.log",
+      "seconds": 3.871
+    },
+    {
+      "argv": [
+        "scripts/lake.sh",
+        "env",
+        "lean",
+        "Checks/Axioms.lean"
+      ],
+      "exit_code": 0,
+      "log": "axioms.log",
+      "seconds": 3.629
+    }
+  ],
+  "dependencies_after": {
+    "Cli": {
+      "approved_patch": false,
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover/lean4-cli"
+    },
+    "DensityHalesJewett": {
+      "approved_patch": false,
+      "rev": "3c6da9d0aadb653d44410ead321f86ca1e2b5b57",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/gdahia/DensityHalesJewett.git"
+    },
+    "LeanSearchClient": {
+      "approved_patch": false,
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    "Qq": {
+      "approved_patch": false,
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    "ShelahHalesJewett": {
+      "approved_patch": false,
+      "rev": "ff6a03d77a4933514d47e7dac3f5a631493508e3",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/gdahia/ShelahHalesJewett"
+    },
+    "aesop": {
+      "approved_patch": false,
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    "batteries": {
+      "approved_patch": false,
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    "importGraph": {
+      "approved_patch": false,
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    "mathlib": {
+      "approved_patch": false,
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "plausible": {
+      "approved_patch": false,
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    "proofwidgets": {
+      "approved_patch": false,
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    "uniformTuran": {
+      "approved_patch": true,
+      "rev": "8d5cee317e7b805956f8c64131c1c38ebb0ad344",
+      "tracked_diff_sha256": "833c71da033f9ad4ee67d8f98a982723b02104d6d41cbe65f77688739340c9d8",
+      "url": "https://github.com/xliu2022/uniform-turan-zero-density-lean.git"
+    }
+  },
+  "dependencies_before": {
+    "Cli": {
+      "approved_patch": false,
+      "rev": "50810f72af7618bee62fe9800dc26e806c188703",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover/lean4-cli"
+    },
+    "DensityHalesJewett": {
+      "approved_patch": false,
+      "rev": "3c6da9d0aadb653d44410ead321f86ca1e2b5b57",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/gdahia/DensityHalesJewett.git"
+    },
+    "LeanSearchClient": {
+      "approved_patch": false,
+      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    "Qq": {
+      "approved_patch": false,
+      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/quote4"
+    },
+    "ShelahHalesJewett": {
+      "approved_patch": false,
+      "rev": "ff6a03d77a4933514d47e7dac3f5a631493508e3",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/gdahia/ShelahHalesJewett"
+    },
+    "aesop": {
+      "approved_patch": false,
+      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/aesop"
+    },
+    "batteries": {
+      "approved_patch": false,
+      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/batteries"
+    },
+    "importGraph": {
+      "approved_patch": false,
+      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/import-graph"
+    },
+    "mathlib": {
+      "approved_patch": false,
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "plausible": {
+      "approved_patch": false,
+      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/plausible"
+    },
+    "proofwidgets": {
+      "approved_patch": false,
+      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    "uniformTuran": {
+      "approved_patch": true,
+      "rev": "8d5cee317e7b805956f8c64131c1c38ebb0ad344",
+      "tracked_diff_sha256": "833c71da033f9ad4ee67d8f98a982723b02104d6d41cbe65f77688739340c9d8",
+      "url": "https://github.com/xliu2022/uniform-turan-zero-density-lean.git"
+    }
+  },
+  "finished_utc": "2026-12-09T01:51:13.640443+00:00",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "local_build_warnings": [],
+  "scope": "Current source build, expanded statement checks including the main characterization, and transitive axiom audit",
+  "source_freeze": {
+    "files": 183,
+    "passed": true,
+    "snapshot_sha256": "755b26f5a5c9145df642600d77c02f123251610045962f40a42a9f9ea69e74f1"
+  },
+  "source_stats": {
+    "check_files": 25,
+    "independent_check_files": [
+      "Checks/ApproximateSplitting.lean",
+      "Checks/AuxiliaryProductEmbedding.lean",
+      "Checks/Axioms.lean",
+      "Checks/Characterization.lean",
+      "Checks/CloneMerging.lean",
+      "Checks/CloneSelector.lean",
+      "Checks/ColoredLawCanonization.lean",
+      "Checks/ColoredSelector.lean",
+      "Checks/FiniteCore.lean",
+      "Checks/FinitePalette.lean",
+      "Checks/FiniteWalks.lean",
+      "Checks/GlobalFaceProduct.lean",
+      "Checks/HeadSelector.lean",
+      "Checks/IntervalReplication.lean",
+      "Checks/InverseSplittingStep.lean",
+      "Checks/MixedRankGeometry.lean",
+      "Checks/MixedRankRealization.lean",
+      "Checks/NativeAddressBridge.lean",
+      "Checks/NativeProductSelection.lean",
+      "Checks/OrderedColoredRamsey.lean",
+      "Checks/PositionSelector.lean",
+      "Checks/Statements.lean",
+      "Checks/SufficiencyIngredients.lean",
+      "Checks/UpstreamDependencies.lean"
+    ],
+    "lean_files": 173,
+    "lean_lines": 29283,
+    "lexical_declaration_keywords": {
+      "abbrev": 77,
+      "def": 518,
+      "example": 77,
+      "inductive": 1,
+      "lemma": 0,
+      "structure": 18,
+      "theorem": 1429
+    },
+    "lexical_placeholder_scan": "passed",
+    "mathematical_files": 148,
+    "root_reachability": {
+      "Checks": [
+        "Checks",
+        "Checks.ApproximateSplitting",
+        "Checks.AuxiliaryProductEmbedding",
+        "Checks.Axioms",
+        "Checks.Characterization",
+        "Checks.CloneMerging",
+        "Checks.CloneSelector",
+        "Checks.ColoredLawCanonization",
+        "Checks.ColoredSelector",
+        "Checks.FiniteCore",
+        "Checks.FinitePalette",
+        "Checks.FiniteWalks",
+        "Checks.GlobalFaceProduct",
+        "Checks.HeadSelector",
+        "Checks.IntervalReplication",
+        "Checks.InverseSplittingStep",
+        "Checks.MixedRankGeometry",
+        "Checks.MixedRankRealization",
+        "Checks.NativeAddressBridge",
+        "Checks.NativeProductSelection",
+        "Checks.OrderedColoredRamsey",
+        "Checks.PositionSelector",
+        "Checks.Statements",
+        "Checks.SufficiencyIngredients",
+        "Checks.UpstreamDependencies"
+      ],
+      "GeneralUniformTuran": [
+        "GeneralUniformTuran",
+        "GeneralUniformTuran.ActualFaceCoordinateSplit",
+        "GeneralUniformTuran.Adapters.CompleteLayer",
+        "GeneralUniformTuran.Adapters.OrderedCounting",
+        "GeneralUniformTuran.AddressCellDensity",
+        "GeneralUniformTuran.AddressFaceProduct",
+        "GeneralUniformTuran.AddressInputCells",
+        "GeneralUniformTuran.AddressSamplingBridge",
+        "GeneralUniformTuran.AdjacentSwapStructure",
+        "GeneralUniformTuran.AllInputCompletions",
+        "GeneralUniformTuran.ApproximateSplitting",
+        "GeneralUniformTuran.AuxiliaryCompletion",
+        "GeneralUniformTuran.AuxiliaryExposure",
+        "GeneralUniformTuran.AuxiliaryNativeCompletion",
+        "GeneralUniformTuran.AuxiliaryPatterns",
+        "GeneralUniformTuran.AuxiliaryPrefix",
+        "GeneralUniformTuran.AuxiliaryProductEmbedding",
+        "GeneralUniformTuran.AuxiliaryStageSelection",
+        "GeneralUniformTuran.Characterization",
+        "GeneralUniformTuran.CloneErrorBudget",
+        "GeneralUniformTuran.CloneHeadGeometry",
+        "GeneralUniformTuran.CloneInjectionFactor",
+        "GeneralUniformTuran.CloneLawComparison",
+        "GeneralUniformTuran.CloneLocalModel",
+        "GeneralUniformTuran.CloneMergeEvents",
+        "GeneralUniformTuran.CloneMergeInduction",
+        "GeneralUniformTuran.CloneMergeStep",
+        "GeneralUniformTuran.CloneMomentComparison",
+        "GeneralUniformTuran.ClonePlacementModel",
+        "GeneralUniformTuran.ClonePlacementSelector",
+        "GeneralUniformTuran.CloneRowIndependence",
+        "GeneralUniformTuran.CloneSelector",
+        "GeneralUniformTuran.CloneSplitting",
+        "GeneralUniformTuran.CloneStructures",
+        "GeneralUniformTuran.ColoredCanonicalStep",
+        "GeneralUniformTuran.ColoredCopies",
+        "GeneralUniformTuran.ColoredCopyCanonization",
+        "GeneralUniformTuran.ColoredJointExtension",
+        "GeneralUniformTuran.ColoredLawCanonization",
+        "GeneralUniformTuran.ColoredLawMesh",
+        "GeneralUniformTuran.ColoredRamseyExtraction",
+        "GeneralUniformTuran.ColoredRamseyIteration",
+        "GeneralUniformTuran.ColoredRamseyTemplate",
+        "GeneralUniformTuran.ColoredStructures",
+        "GeneralUniformTuran.ConsecutiveDistribution",
+        "GeneralUniformTuran.ConsecutiveSelector",
+        "GeneralUniformTuran.Density",
+        "GeneralUniformTuran.DensityInvariance",
+        "GeneralUniformTuran.DensityRestriction",
+        "GeneralUniformTuran.DistributionOrderInvariance",
+        "GeneralUniformTuran.EmptyInputs",
+        "GeneralUniformTuran.EmptySelector",
+        "GeneralUniformTuran.FaceColoringGlue",
+        "GeneralUniformTuran.FaceCoordinateSplit",
+        "GeneralUniformTuran.FaceLayered",
+        "GeneralUniformTuran.FaceMasks",
+        "GeneralUniformTuran.FacePaletteObstruction",
+        "GeneralUniformTuran.FiniteOrderRepair",
+        "GeneralUniformTuran.FinitePalette",
+        "GeneralUniformTuran.FinitePermutationRepair",
+        "GeneralUniformTuran.FiniteSwapSelector",
+        "GeneralUniformTuran.FiniteWalks",
+        "GeneralUniformTuran.Foundations.Density",
+        "GeneralUniformTuran.Foundations.TestSystem",
+        "GeneralUniformTuran.FrozenHeadLaw",
+        "GeneralUniformTuran.GlobalFaceProduct",
+        "GeneralUniformTuran.HeadIndependentLaw",
+        "GeneralUniformTuran.HeadIndependentRestriction",
+        "GeneralUniformTuran.HeadProductSelector",
+        "GeneralUniformTuran.HeadSelector",
+        "GeneralUniformTuran.HeadShadowGenerator",
+        "GeneralUniformTuran.HeadShadowGeometry",
+        "GeneralUniformTuran.HostCompletionRepair",
+        "GeneralUniformTuran.InputCylinder",
+        "GeneralUniformTuran.IntervalOverlap",
+        "GeneralUniformTuran.IntervalReplication",
+        "GeneralUniformTuran.IntervalSelector",
+        "GeneralUniformTuran.InverseSplittingStep",
+        "GeneralUniformTuran.LabelRelabeling",
+        "GeneralUniformTuran.LayeredHeadIndependence",
+        "GeneralUniformTuran.LayeredProductEmbedding",
+        "GeneralUniformTuran.LayeredProductModel",
+        "GeneralUniformTuran.LayeringStages",
+        "GeneralUniformTuran.MaskCompletionSampling",
+        "GeneralUniformTuran.MixedRankAlphabet",
+        "GeneralUniformTuran.MixedRankAveraging",
+        "GeneralUniformTuran.MixedRankCounting",
+        "GeneralUniformTuran.MixedRankGeometry",
+        "GeneralUniformTuran.MixedRankHost",
+        "GeneralUniformTuran.MixedRankProbability",
+        "GeneralUniformTuran.MixedRankRandomSlices",
+        "GeneralUniformTuran.MixedRankRealization",
+        "GeneralUniformTuran.MixedRankSliceBridge",
+        "GeneralUniformTuran.MixedRankSliceGeometry",
+        "GeneralUniformTuran.NativeAddressAvoidance",
+        "GeneralUniformTuran.NativeProductSelection",
+        "GeneralUniformTuran.NativeSelectedEmbedding",
+        "GeneralUniformTuran.NativeSufficiency",
+        "GeneralUniformTuran.NativeSufficiencyParameters",
+        "GeneralUniformTuran.NoHeads",
+        "GeneralUniformTuran.OrderedColoredRamsey",
+        "GeneralUniformTuran.Palette",
+        "GeneralUniformTuran.PaletteCopyTransfer",
+        "GeneralUniformTuran.PaletteRealization",
+        "GeneralUniformTuran.Palettes.ConditionalCapacity",
+        "GeneralUniformTuran.Palettes.ConditionalCompletion",
+        "GeneralUniformTuran.Palettes.ConditionalCounting",
+        "GeneralUniformTuran.Palettes.ConditionalSliceGeometry",
+        "GeneralUniformTuran.Palettes.ConditionalUniformRandomLower",
+        "GeneralUniformTuran.Palettes.ConditionalUniformThreshold",
+        "GeneralUniformTuran.Palettes.Finite",
+        "GeneralUniformTuran.Palettes.ObservedFaces",
+        "GeneralUniformTuran.Palettes.OrderedTuples",
+        "GeneralUniformTuran.Palettes.PermutedTests",
+        "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+        "GeneralUniformTuran.Palettes.RandomLowerBound",
+        "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+        "GeneralUniformTuran.Palettes.ScopedPatterns",
+        "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+        "GeneralUniformTuran.Palettes.WeightedTests",
+        "GeneralUniformTuran.Palettes.Weights",
+        "GeneralUniformTuran.PartiteAmalgamation",
+        "GeneralUniformTuran.PartiteColoredRamsey",
+        "GeneralUniformTuran.PartitionCriterion",
+        "GeneralUniformTuran.PatternCopies",
+        "GeneralUniformTuran.PositionAddresses",
+        "GeneralUniformTuran.PositionPartiteModel",
+        "GeneralUniformTuran.PositionSelector",
+        "GeneralUniformTuran.ProductExposure",
+        "GeneralUniformTuran.ProjectedColoredCore",
+        "GeneralUniformTuran.ProjectedFaceColoring",
+        "GeneralUniformTuran.RegularityCompletion",
+        "GeneralUniformTuran.RowPartitionCriterion",
+        "GeneralUniformTuran.SelectorDHJ",
+        "GeneralUniformTuran.SelectorFaceColors",
+        "GeneralUniformTuran.SelectorModel",
+        "GeneralUniformTuran.SelectorOrder",
+        "GeneralUniformTuran.SimultaneousSelector",
+        "GeneralUniformTuran.SurveyDensityBridge",
+        "GeneralUniformTuran.SwapSelector",
+        "GeneralUniformTuran.Targets",
+        "GeneralUniformTuran.TestSystem",
+        "GeneralUniformTuran.TreeExtraction",
+        "GeneralUniformTuran.TreePalette",
+        "GeneralUniformTuran.TreeRestrictions",
+        "GeneralUniformTuran.TreeTransport",
+        "GeneralUniformTuran.TruncationPlateau",
+        "GeneralUniformTuran.TypedArray"
+      ]
+    }
+  },
+  "started_utc": "2026-12-09T01:50:13.557462+00:00",
+  "status": "passed"
+}

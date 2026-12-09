@@ -1,0 +1,9 @@
+module
+
+import GeneralUniformTuran.FinitePalette
+
+#check GeneralUniformTuran.TypedPalette.completionFraction_pos_iff
+#check GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction
+
+#print axioms GeneralUniformTuran.TypedPalette.completionFraction_pos_iff
+#print axioms GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction

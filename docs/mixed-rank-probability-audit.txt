@@ -1,0 +1,9 @@
+'GeneralUniformTuran.MixedRankProbability.exists_supported_centeredSums_variableBudget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankProbability.exists_mixedSliceBudget_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankRandomSlices.exists_uniform_order_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

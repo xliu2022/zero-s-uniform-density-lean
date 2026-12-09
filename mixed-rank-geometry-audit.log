@@ -1,0 +1,39 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le {r n : ℕ} (A : GeneralUniformTuran.Coordinate r)
+  (y : GeneralUniformTuran.MixedRankGeometry.Outside A → Fin n) :
+  (GeneralUniformTuran.MixedRankGeometry.activeFaces A y).card ≤ n.choose (Finset.card A)
+GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces {r n : ℕ}
+  (A B : GeneralUniformTuran.Coordinate r) (hBA : B ≠ A) (y : GeneralUniformTuran.MixedRankGeometry.Outside A → Fin n)
+  (x : ↥A → Fin n) :
+  Finset.image (GeneralUniformTuran.MixedRankGeometry.joinFace A y x) B ∉
+    GeneralUniformTuran.MixedRankGeometry.activeFaces A y
+GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen.{u_1} {r n : ℕ} {K : Type u_1}
+  {colorType : K → Fin r} (A : GeneralUniformTuran.ProperCoordinate r)
+  (y : GeneralUniformTuran.MixedRankGeometry.Outside ↑A → Fin n) (x : ↥↑A → Fin n)
+  (hinj : Function.Injective (GeneralUniformTuran.MixedRankGeometry.joinFace (↑A) y x)) (fallback c : K)
+  (hfallback : colorType fallback = GeneralUniformTuran.coordinateArity A)
+  (hc : colorType c = GeneralUniformTuran.coordinateArity A) (color : GeneralUniformTuran.ActualFace r n → K)
+  (hcolor : GeneralUniformTuran.WellTyped GeneralUniformTuran.actualFaceArity colorType color) :
+  GeneralUniformTuran.WellTyped GeneralUniformTuran.actualFaceArity colorType
+      (Function.update (GeneralUniformTuran.MixedRankGeometry.frozenColoring A y fallback color)
+        (GeneralUniformTuran.MixedRankGeometry.physicalFace
+          (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) A)
+        c) ∧
+    GeneralUniformTuran.MixedRankGeometry.facePattern
+        (Function.update (GeneralUniformTuran.MixedRankGeometry.frozenColoring A y fallback color)
+          (GeneralUniformTuran.MixedRankGeometry.physicalFace
+            (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) A)
+          c)
+        (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) =
+      Function.update
+        (GeneralUniformTuran.MixedRankGeometry.facePattern color
+          (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj))
+        A c
+'GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

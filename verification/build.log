@@ -1,0 +1,266 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+⚠ [6450/6618] Replayed UniformTuran.Ordered
+warning: UniformTuran/Ordered.lean:5:0: 'Mathlib.Data.Prod.Lex' has been deprecated: please replace this import by
+
+import Mathlib.Order.Prod.Lex.Basic
+⚠ [6998/7118] Replayed UniformTuran.Probability.MultipartiteEmbedding
+warning: UniformTuran/Probability/MultipartiteEmbedding.lean:9:0: 'Mathlib.Data.Sigma.Order' has been deprecated: please replace this import by
+
+import Mathlib.Order.Sigma
+ℹ [7323/7372] Replayed Checks.FinitePalette
+info: Checks/FinitePalette.lean:5:0: GeneralUniformTuran.TypedPalette.completionFraction_pos_iff.{uC, uK, uT} {C : Type uC} {K : Type uK} {Θ : Type uT}
+  {coordType : C → Θ} {colorType : K → Θ} [Fintype C] [Fintype K]
+  (P : GeneralUniformTuran.TypedPalette coordType colorType) {I : Finset C}
+  (a : GeneralUniformTuran.TypedInput coordType colorType I) :
+  0 < P.completionFraction a ↔ ∃ b ∈ P.allowed, ∀ (i : ↥I), b ↑i = a.color i
+info: Checks/FinitePalette.lean:6:0: GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction.{uC, uK, uT} {C : Type uC} {K : Type uK}
+  {Θ : Type uT} {coordType : C → Θ} {colorType : K → Θ} [Fintype C] [Fintype K]
+  (P : GeneralUniformTuran.TypedPalette coordType colorType) (masks : Set (Finset C))
+  (hcolors : Function.Surjective colorType) :
+  P.HasPositiveCompletion masks ↔
+    ∃ δ, 0 < δ ∧ ∀ I ∈ masks, ∀ (a : GeneralUniformTuran.TypedInput coordType colorType I), δ ≤ P.completionFraction a
+info: Checks/FinitePalette.lean:8:0: 'GeneralUniformTuran.TypedPalette.completionFraction_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/FinitePalette.lean:9:0: 'GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7327/7372] Replayed Checks.MixedRankGeometry
+info: Checks/MixedRankGeometry.lean:5:0: GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le {r n : ℕ} (A : GeneralUniformTuran.Coordinate r)
+  (y : GeneralUniformTuran.MixedRankGeometry.Outside A → Fin n) :
+  (GeneralUniformTuran.MixedRankGeometry.activeFaces A y).card ≤ n.choose (Finset.card A)
+info: Checks/MixedRankGeometry.lean:6:0: GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces {r n : ℕ}
+  (A B : GeneralUniformTuran.Coordinate r) (hBA : B ≠ A) (y : GeneralUniformTuran.MixedRankGeometry.Outside A → Fin n)
+  (x : ↥A → Fin n) :
+  Finset.image (GeneralUniformTuran.MixedRankGeometry.joinFace A y x) B ∉
+    GeneralUniformTuran.MixedRankGeometry.activeFaces A y
+info: Checks/MixedRankGeometry.lean:7:0: GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen.{u_1} {r n : ℕ} {K : Type u_1}
+  {colorType : K → Fin r} (A : GeneralUniformTuran.ProperCoordinate r)
+  (y : GeneralUniformTuran.MixedRankGeometry.Outside ↑A → Fin n) (x : ↥↑A → Fin n)
+  (hinj : Function.Injective (GeneralUniformTuran.MixedRankGeometry.joinFace (↑A) y x)) (fallback c : K)
+  (hfallback : colorType fallback = GeneralUniformTuran.coordinateArity A)
+  (hc : colorType c = GeneralUniformTuran.coordinateArity A) (color : GeneralUniformTuran.ActualFace r n → K)
+  (hcolor : GeneralUniformTuran.WellTyped GeneralUniformTuran.actualFaceArity colorType color) :
+  GeneralUniformTuran.WellTyped GeneralUniformTuran.actualFaceArity colorType
+      (Function.update (GeneralUniformTuran.MixedRankGeometry.frozenColoring A y fallback color)
+        (GeneralUniformTuran.MixedRankGeometry.physicalFace
+          (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) A)
+        c) ∧
+    GeneralUniformTuran.MixedRankGeometry.facePattern
+        (Function.update (GeneralUniformTuran.MixedRankGeometry.frozenColoring A y fallback color)
+          (GeneralUniformTuran.MixedRankGeometry.physicalFace
+            (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) A)
+          c)
+        (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj) =
+      Function.update
+        (GeneralUniformTuran.MixedRankGeometry.facePattern color
+          (GeneralUniformTuran.MixedRankGeometry.joinedEmbedding (↑A) y x hinj))
+        A c
+info: Checks/MixedRankGeometry.lean:9:0: 'GeneralUniformTuran.MixedRankGeometry.card_activeFaces_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/MixedRankGeometry.lean:10:0: 'GeneralUniformTuran.MixedRankGeometry.image_otherFace_not_mem_activeFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/MixedRankGeometry.lean:11:0: 'GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7335/7372] Replayed Checks.FiniteWalks
+info: Checks/FiniteWalks.lean:5:0: GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle.{u} {α : Type u} {R : α → α → Prop} {a : α}
+  (hcycle : Relation.TransGen R a a) (s : ℕ) : ∃ w, w 0 = a ∧ ∀ (i : Fin s), R (w i.castSucc) (w i.succ)
+info: Checks/FiniteWalks.lean:6:0: GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks.{u} {α : Type u} [Fintype α] (R : α → α → Prop) (s : ℕ)
+  (hcard : Fintype.card α ≤ s)
+  (hwalk : ∀ (w : Fin (s + 1) → α), (∀ (i : Fin s), R (w i.castSucc) (w i.succ)) → Function.Injective w) :
+  GeneralUniformTuran.Acyclic R
+info: Checks/FiniteWalks.lean:8:0: 'GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/FiniteWalks.lean:9:0: 'GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7337/7372] Replayed Checks.UpstreamDependencies
+info: Checks/UpstreamDependencies.lean:9:0: UniformTuran.StrongRegularity.partitionExistence (r : ℕ) (hr : 2 ≤ r) :
+  UniformTuran.StrongRegularity.PartitionExistence r
+info: Checks/UpstreamDependencies.lean:10:0: UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular.{u_1, u_2} {ι : Type u_1} [Fintype ι]
+  [DecidableEq ι] {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {a : ℕ → ℕ}
+  {height M : ℕ} (P : UniformTuran.Regularity.LabelSystem Vertex a height) [∀ (i : ι), Nonempty (Vertex i)] {ε μ : ℝ}
+  (hreg : P.LowRegular ε) (hε : 0 ≤ ε) (hμ : μ < 1) (ha : ∀ (k : ℕ), 2 ≤ k → k ≤ height → 0 < a k)
+  (hsmall : UniformTuran.Regularity.AddressCounting.UniformSmall a M height ε μ) {h : ℕ} (hh : h ≤ height)
+  {J : Finset ι} (hJ : J.card ≤ M) (α : UniformTuran.Regularity.Address a J h) : (P.addressClass hh α).Nonempty
+info: Checks/UpstreamDependencies.lean:11:0: UniformTuran.Regularity.LabelSystem.addressClass_card_bounds_equal.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {a : ℕ → ℕ} {height M : ℕ}
+  (P : UniformTuran.Regularity.LabelSystem Vertex a height) [∀ (i : ι), Nonempty (Vertex i)] {ε μ : ℝ}
+  (hreg : P.LowRegular ε) (hε : 0 ≤ ε) (hμ : μ < 1) (ha : ∀ (k : ℕ), 2 ≤ k → k ≤ height → 0 < a k)
+  (hsmall : UniformTuran.Regularity.AddressCounting.UniformSmall a M height ε μ) {J : Finset ι} (hJ : J.card ≤ M)
+  {h : ℕ} (hh1 : 1 ≤ h) (hh : h ≤ height) (α : UniformTuran.Regularity.Address a J h) (m : ℕ)
+  (hm : ∀ i ∈ J, Fintype.card (Vertex i) = m) :
+  (1 - μ) * ↑m ^ J.card *
+        UniformTuran.Regularity.DenseCounting.densityProduct J.card
+          (UniformTuran.Regularity.AddressCounting.labelDensity a) h ≤
+      ↑(P.addressClass hh α).card ∧
+    ↑(P.addressClass hh α).card ≤
+      (1 + μ) * ↑m ^ J.card *
+        UniformTuran.Regularity.DenseCounting.densityProduct J.card
+          (UniformTuran.Regularity.AddressCounting.labelDensity a) h
+info: Checks/UpstreamDependencies.lean:12:0: UniformTuran.Regularity.regular_complex_host_embedding.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {r : ℕ}
+  [∀ (i : ι), Nonempty (Vertex i)] (F : UniformTuran.UHypergraph r ι)
+  (H : UniformTuran.UHypergraph r ((i : ι) × Vertex i)) (C : UniformTuran.Regularity.TupleCells Vertex) (hr : 2 ≤ r)
+  (hru : r ≤ Fintype.card ι) (a : ℕ → ℕ) (ha : ∀ (ℓ : ℕ), 2 ≤ ℓ → ℓ ≤ r - 1 → 0 < a ℓ)
+  (dTop : UniformTuran.Regularity.DenseCounting.ClusterFace Finset.univ → ℝ) {d₀ : ℝ} (hd₀ : 0 < d₀)
+  (hbottom : ∀ (I : Finset ι), I.card ≤ 1 → C I = Finset.univ)
+  (hlow :
+    ∀ (I : Finset ι),
+      2 ≤ I.card →
+        I.card ≤ r - 1 →
+          UniformTuran.Regularity.IsRegular (UniformTuran.Regularity.tupleHost I)
+            (UniformTuran.Regularity.boundaryGraph C I) (UniformTuran.Regularity.tupleGraph I (C I))
+            (UniformTuran.Regularity.embeddingLowTolerance (Fintype.card ι) r a)
+            (UniformTuran.Regularity.AddressCounting.labelDensity a I.card) 1)
+  (htop :
+    ∀ (S : UniformTuran.Regularity.DenseCounting.ClusterFace Finset.univ)
+      (hS : S ∈ UniformTuran.Regularity.edgeFaces F),
+      UniformTuran.Regularity.IsRegular (UniformTuran.Regularity.tupleHost ↑S)
+        (UniformTuran.Regularity.boundaryGraph C ↑S)
+        (UniformTuran.Regularity.restrictToCliques (UniformTuran.Regularity.tupleHost ↑S)
+          (UniformTuran.UHypergraph.castArity ⋯ H) (UniformTuran.Regularity.boundaryGraph C ↑S))
+        (UniformTuran.Regularity.embeddingSigma (Fintype.card ι) r d₀) (dTop S)
+        (UniformTuran.Regularity.embeddingRequiredTests (Fintype.card ι) r d₀ a))
+  (hdTop : ∀ S ∈ UniformTuran.Regularity.edgeFaces F, d₀ ≤ dTop S) : F.ContainsCopy H
+info: Checks/UpstreamDependencies.lean:13:0: UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le.{u_1, u_2} {Ω : Type u_1} [Fintype Ω]
+  (μ : UniformTuran.Probability.FinLaw Ω) {n : ℕ} {ι : Type u_2} [Fintype ι] (hn : 0 < n) (Y : ι → Fin n → Ω → ℝ)
+  {a c : ι → ℝ} (hInd : μ.Independent fun s ω t => Y s t ω) (hMom : ∀ (s : ι), μ.SecondMomentPattern (Y s) (a s) (c s))
+  (hc0 : ∀ (s : ι), 0 ≤ c s) (hca : ∀ (s : ι), c s ≤ a s) (ha1 : ∀ (s : ι), a s ≤ 1) :
+  (μ.expect fun ω =>
+      (UniformTuran.Probability.FinLaw.diagonalAverage Y ω - UniformTuran.Probability.FinLaw.productAverage Y ω) ^ 2) ≤
+    1 / ↑n
+info: Checks/UpstreamDependencies.lean:14:0: Combinatorics.Line.exists_of_density.{u_1} {α : Type u_1} [Fintype α] {δ : ℝ} (hδ : 0 < δ) {n : ℕ}
+  (hn : ack (4 * Fintype.card α) (Fintype.card α + ⌈1 / δ⌉₊) ≤ n) (A : Finset (Fin n → α))
+  (hAδ : δ * ↑(Fintype.card α) ^ n ≤ ↑A.card) : ∃ l, ∀ (x : α), ↑l x ∈ A
+info: Checks/UpstreamDependencies.lean:16:0: 'UniformTuran.StrongRegularity.partitionExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/UpstreamDependencies.lean:17:0: 'UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/UpstreamDependencies.lean:18:0: 'UniformTuran.Regularity.regular_complex_host_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/UpstreamDependencies.lean:19:0: 'UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/UpstreamDependencies.lean:20:0: 'Combinatorics.Line.exists_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7361/7372] Built GeneralUniformTuran (1.3s)
+ℹ [7364/7372] Replayed Checks.Characterization
+info: Checks/Characterization.lean:49:0: 'GeneralUniformTuran.NativeSufficiency.faceLayered_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Characterization.lean:50:0: 'GeneralUniformTuran.NativeSufficiency.density_eq_zero_of_faceLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Characterization.lean:51:0: 'GeneralUniformTuran.density_zero_iff_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Characterization.lean:52:0: 'GeneralUniformTuran.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Characterization.lean:53:0: 'GeneralUniformTuran.localCharacterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7366/7372] Built Checks.NativeProductSelection (1.4s)
+info: Checks/NativeProductSelection.lean:80:0: 'GeneralUniformTuran.AuxiliaryProduct.edgeEnumeration_fullEdge_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/NativeProductSelection.lean:81:0: 'GeneralUniformTuran.AuxiliaryProduct.selectedKernelSuccess_iff_actual_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/NativeProductSelection.lean:82:0: 'GeneralUniformTuran.AuxiliaryProduct.native_allSupportedCompletions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/NativeProductSelection.lean:83:0: 'GeneralUniformTuran.AuxiliaryProduct.exists_native_product_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7368/7372] Built Checks.Axioms (2.2s)
+info: Checks/Axioms.lean:26:0: AXIOM_AUDIT_OK GeneralUniformTuran: 3095 declarations
+info: Checks/Axioms.lean:26:0: AXIOM_AUDIT_OK UniformTuran: 3324 declarations
+info: Checks/Axioms.lean:26:0: AXIOM_AUDIT_OK DensityHalesJewett: 185 declarations
+info: Checks/Axioms.lean:26:0: AXIOM_AUDIT_OK ShelahHalesJewett: 18 declarations
+info: Checks/Axioms.lean:26:0: AXIOM_AUDIT_TOTAL 6622; allowed: propext, Classical.choice, Quot.sound
+info: Checks/Axioms.lean:56:0: 'GeneralUniformTuran.TypedArray.Layering.admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:57:0: 'GeneralUniformTuran.TypedArray.layering_iff_acyclic_rowPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:58:0: 'GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:59:0: 'GeneralUniformTuran.SurveyDensityBridge.sTuranDensity_eq_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:60:0: 'GeneralUniformTuran.FiniteProbability.diagonal_product_average_test_abs_le_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:61:0: 'GeneralUniformTuran.NoHeads.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:62:0: 'GeneralUniformTuran.TreePalette.MaskSystem.palette_positive_completion_nodeCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:63:0: 'GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:64:0: 'GeneralUniformTuran.TreePalette.MaskSystem.admits_bounded_palette_layering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:65:0: 'GeneralUniformTuran.faceLayered_iff_admits_every_finite_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:66:0: 'GeneralUniformTuran.PaletteCopyTransfer.isFree_of_forbids_all_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:67:0: 'GeneralUniformTuran.MixedRankRealization.exists_uniform_dense_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:68:0: 'GeneralUniformTuran.MixedRankRealization.paletteRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:69:0: 'GeneralUniformTuran.positive_density_of_not_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:70:0: 'GeneralUniformTuran.faceLayered_of_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:71:0: 'GeneralUniformTuran.SelectorDHJ.exists_uniform_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:72:0: 'GeneralUniformTuran.ConsecutiveSelector.exists_uniform_colored_ordered_partite_copy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:73:0: 'GeneralUniformTuran.ConsecutiveSelector.exists_colored_partite_ramsey' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:74:0: 'GeneralUniformTuran.HeadShadowGeometry.shadows_disjoint_of_common_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:75:0: 'GeneralUniformTuran.HeadShadowGenerator.independent_position_classes_of_fresh_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:76:0: 'GeneralUniformTuran.ProductExposure.prob_exists_continuation_ge_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:77:0: 'GeneralUniformTuran.LayeredProductModel.current_edge_prob_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:78:0: 'GeneralUniformTuran.LayeredProductModel.prob_prefixSuccess_step_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:79:0: 'GeneralUniformTuran.LayeredHeadIndependence.independent_frozen_indicator_families_of_shadows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:80:0: 'GeneralUniformTuran.LayeredHeadIndependence.independent_frozen_position_indicator_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:81:0: 'GeneralUniformTuran.HostCompletionRepair.good_completion_probability_of_dense_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:82:0: 'GeneralUniformTuran.HostCompletionRepair.exists_collision_free_adaptive_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:83:0: 'GeneralUniformTuran.DensityRestriction.dense_induced_of_vertex_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:84:0: 'GeneralUniformTuran.InputCylinder.domain_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:85:0: 'GeneralUniformTuran.RegularityCompletion.raw_cylinder_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:86:0: 'GeneralUniformTuran.RegularityCompletion.crossing_cylinder_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:87:0: 'GeneralUniformTuran.RegularityCompletion.good_completion_probability_from_counted_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:88:0: 'GeneralUniformTuran.AuxiliaryProduct.exists_auxiliary_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:89:0: 'GeneralUniformTuran.AuxiliaryProduct.exists_faceLayered_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:90:0: 'GeneralUniformTuran.AuxiliaryProduct.exists_native_product_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:91:0: 'GeneralUniformTuran.NativeSufficiency.faceLayered_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:92:0: 'GeneralUniformTuran.NativeSufficiency.density_eq_zero_of_faceLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Checks/Axioms.lean:93:0: 'GeneralUniformTuran.density_zero_iff_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks/Axioms.lean:94:0: 'GeneralUniformTuran.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7370/7372] Built Checks (157ms)
+Build completed successfully (7372 jobs).

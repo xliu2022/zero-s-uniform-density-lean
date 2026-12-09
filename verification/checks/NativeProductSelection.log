@@ -1,0 +1,14 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+'GeneralUniformTuran.AuxiliaryProduct.edgeEnumeration_fullEdge_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.selectedKernelSuccess_iff_actual_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.native_allSupportedCompletions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.exists_native_product_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

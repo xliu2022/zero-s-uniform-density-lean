@@ -1,0 +1,25 @@
+name = "generalUniformTuran"
+version = "0.1.0"
+defaultTargets = ["GeneralUniformTuran", "Checks"]
+
+[[lean_lib]]
+name = "GeneralUniformTuran"
+
+[[lean_lib]]
+name = "Checks"
+
+[[require]]
+name = "uniformTuran"
+git = "https://github.com/xliu2022/uniform-turan-zero-density-lean.git"
+rev = "8d5cee317e7b805956f8c64131c1c38ebb0ad344"
+
+[[require]]
+name = "DensityHalesJewett"
+git = "https://github.com/gdahia/DensityHalesJewett.git"
+rev = "3c6da9d0aadb653d44410ead321f86ca1e2b5b57"
+
+# Root pin takes precedence over transitive Mathlib versions.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"

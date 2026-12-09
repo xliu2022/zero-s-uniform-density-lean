@@ -1,0 +1,133 @@
+{
+  "uploaded_archive_sha256": "6bb05fa39b5d2cd195a022f5d90675104d18a0806ef16b3e5319834e543e3bff",
+  "count": 21,
+  "scope": "All current modules copied byte-for-byte from the uploaded Stage 10 source; all are rebuilt in the current source verification.",
+  "files": [
+    {
+      "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+      "bytes": 6546,
+      "lines": 158,
+      "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+    },
+    {
+      "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+      "bytes": 5805,
+      "lines": 134,
+      "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+    },
+    {
+      "path": "GeneralUniformTuran/Foundations/Density.lean",
+      "bytes": 9692,
+      "lines": 229,
+      "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+    },
+    {
+      "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+      "bytes": 8671,
+      "lines": 233,
+      "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+      "bytes": 30367,
+      "lines": 666,
+      "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalCompletion.lean",
+      "bytes": 7345,
+      "lines": 163,
+      "sha256": "ffa09c1d73ba92f365ad2681831738a37a549012b07d0f96f64c2fb2dc0bbc4b"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+      "bytes": 7241,
+      "lines": 162,
+      "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalSliceGeometry.lean",
+      "bytes": 16004,
+      "lines": 343,
+      "sha256": "d327cbde9f358aa10dcedfeb4b26b6e7e99b3654fdf2ead987dd1e29dea8da9e"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalUniformRandomLower.lean",
+      "bytes": 12824,
+      "lines": 275,
+      "sha256": "46a16af5319881ef1f60b0deed13dbe56fa2bcfba51685a1bb9dbea1891dbe7f"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ConditionalUniformThreshold.lean",
+      "bytes": 7641,
+      "lines": 154,
+      "sha256": "33c386ec254208fefc27a4076acc0f6c44057125ac0167d9235a13b5402dbaea"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/Finite.lean",
+      "bytes": 9200,
+      "lines": 234,
+      "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+      "bytes": 5149,
+      "lines": 130,
+      "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+      "bytes": 7515,
+      "lines": 170,
+      "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+      "bytes": 7855,
+      "lines": 187,
+      "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+      "bytes": 20199,
+      "lines": 420,
+      "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+      "bytes": 10909,
+      "lines": 232,
+      "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+      "bytes": 9346,
+      "lines": 208,
+      "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+      "bytes": 6451,
+      "lines": 151,
+      "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+      "bytes": 18748,
+      "lines": 407,
+      "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+      "bytes": 4564,
+      "lines": 110,
+      "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+    },
+    {
+      "path": "GeneralUniformTuran/Palettes/Weights.lean",
+      "bytes": 9247,
+      "lines": 231,
+      "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+    }
+  ]
+}

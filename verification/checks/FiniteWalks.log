@@ -1,0 +1,10 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle.{u} {α : Type u} {R : α → α → Prop} {a : α}
+  (hcycle : Relation.TransGen R a a) (s : ℕ) : ∃ w, w 0 = a ∧ ∀ (i : Fin s), R (w i.castSucc) (w i.succ)
+GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks.{u} {α : Type u} [Fintype α] (R : α → α → Prop) (s : ℕ)
+  (hcard : Fintype.card α ≤ s)
+  (hwalk : ∀ (w : Fin (s + 1) → α), (∀ (i : Fin s), R (w i.castSucc) (w i.succ)) → Function.Injective w) :
+  GeneralUniformTuran.Acyclic R
+'GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks' depends on axioms: [propext, Classical.choice, Quot.sound]

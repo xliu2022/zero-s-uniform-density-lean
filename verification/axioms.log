@@ -1,0 +1,102 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+AXIOM_AUDIT_OK GeneralUniformTuran: 3095 declarations
+AXIOM_AUDIT_OK UniformTuran: 3324 declarations
+AXIOM_AUDIT_OK DensityHalesJewett: 185 declarations
+AXIOM_AUDIT_OK ShelahHalesJewett: 18 declarations
+AXIOM_AUDIT_TOTAL 6622; allowed: propext, Classical.choice, Quot.sound
+'GeneralUniformTuran.TypedArray.Layering.admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.TypedArray.layering_iff_acyclic_rowPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.TypedPalette.hasPositiveCompletion_iff_uniform_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.SurveyDensityBridge.sTuranDensity_eq_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.FiniteProbability.diagonal_product_average_test_abs_le_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.NoHeads.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.TreePalette.MaskSystem.palette_positive_completion_nodeCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankGeometry.typed_physical_update_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.TreePalette.MaskSystem.admits_bounded_palette_layering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.faceLayered_iff_admits_every_finite_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.PaletteCopyTransfer.isFree_of_forbids_all_orders' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankRealization.exists_uniform_dense_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankRealization.paletteRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.positive_density_of_not_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.faceLayered_of_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.SelectorDHJ.exists_uniform_line_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.ConsecutiveSelector.exists_uniform_colored_ordered_partite_copy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.ConsecutiveSelector.exists_colored_partite_ramsey' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.HeadShadowGeometry.shadows_disjoint_of_common_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.HeadShadowGenerator.independent_position_classes_of_fresh_pattern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.ProductExposure.prob_exists_continuation_ge_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.LayeredProductModel.current_edge_prob_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.LayeredProductModel.prob_prefixSuccess_step_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.LayeredHeadIndependence.independent_frozen_indicator_families_of_shadows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.LayeredHeadIndependence.independent_frozen_position_indicator_classes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.HostCompletionRepair.good_completion_probability_of_dense_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.HostCompletionRepair.exists_collision_free_adaptive_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.DensityRestriction.dense_induced_of_vertex_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.InputCylinder.domain_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.RegularityCompletion.raw_cylinder_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.RegularityCompletion.crossing_cylinder_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.RegularityCompletion.good_completion_probability_from_counted_cylinder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.exists_auxiliary_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.exists_faceLayered_product_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.AuxiliaryProduct.exists_native_product_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.NativeSufficiency.faceLayered_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.NativeSufficiency.density_eq_zero_of_faceLayered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.density_zero_iff_faceLayered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralUniformTuran.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]

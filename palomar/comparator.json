@@ -1,0 +1,7 @@
+{
+  "challenge_module": "ZeroSChallenge",
+  "solution_module": "ZeroSSolution",
+  "theorem_names": ["ZeroSUniformDensity.characterization"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

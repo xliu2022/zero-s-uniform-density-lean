@@ -1,0 +1,9 @@
+module
+
+import GeneralUniformTuran.FiniteWalks
+
+#check GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle
+#check GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks
+
+#print axioms GeneralUniformTuran.FiniteWalks.exists_walk_of_cycle
+#print axioms GeneralUniformTuran.FiniteWalks.acyclic_of_injective_walks

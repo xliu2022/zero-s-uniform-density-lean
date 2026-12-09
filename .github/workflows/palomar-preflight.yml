@@ -1,0 +1,28 @@
+name: Palomar preflight for Theorem 1.1
+
+on:
+  workflow_dispatch:
+    inputs:
+      authorization_relationship:
+        description: Relationship to the substantive formalization
+        type: choice
+        required: true
+        options:
+          - I am a responsible author or maintainer
+          - I have approval from a responsible author or maintainer
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: zerosuniform
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"palomar","comparator_config_path":"palomar/comparator.json","authorization_relationship":"${{ inputs.authorization_relationship }}"}

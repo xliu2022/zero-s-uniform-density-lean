@@ -1,0 +1,20 @@
+module
+
+import UniformTuran.StrongRegularity.RegularityConstruction
+import UniformTuran.Regularity.AddressCounting
+import UniformTuran.Regularity.PartiteEmbedding
+import UniformTuran.Probability.MomentBounds
+import DensityHalesJewett.Main
+
+#check UniformTuran.StrongRegularity.partitionExistence
+#check UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular
+#check UniformTuran.Regularity.LabelSystem.addressClass_card_bounds_equal
+#check UniformTuran.Regularity.regular_complex_host_embedding
+#check UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le
+#check Combinatorics.Line.exists_of_density
+
+#print axioms UniformTuran.StrongRegularity.partitionExistence
+#print axioms UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular
+#print axioms UniformTuran.Regularity.regular_complex_host_embedding
+#print axioms UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le
+#print axioms Combinatorics.Line.exists_of_density

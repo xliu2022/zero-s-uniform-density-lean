@@ -1,0 +1,1883 @@
+{
+  "source_directory": "/workspace/scratch/a0c5af976286/recovered_stage10/general-uniform-turan-lean",
+  "source_version": "Stage 10 / 0.10.0",
+  "inspection_only": true,
+  "compiled_in_current_toolchain": false,
+  "reports": [
+    {
+      "entries": [
+        "GeneralUniformTuran.Foundations.TestSystem",
+        "GeneralUniformTuran.Foundations.Density"
+      ],
+      "local_module_count": 2,
+      "local_line_count": 462,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        }
+      ],
+      "external_imports": [
+        "UniformTuran.CoordinateDensity"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.RandomLowerBoundModel"
+      ],
+      "local_module_count": 5,
+      "local_line_count": 1135,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.DisjointCoordinates"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ConditionalUniformRandomLower"
+      ],
+      "local_module_count": 12,
+      "local_line_count": 3130,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformRandomLower",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformRandomLower.lean",
+          "sha256": "46a16af5319881ef1f60b0deed13dbe56fa2bcfba51685a1bb9dbea1891dbe7f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.TupleKernel"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.GeneralLowerBound"
+      ],
+      "local_module_count": 19,
+      "local_line_count": 4375,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+          "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalLowerCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalLowerCounting.lean",
+          "sha256": "2635d2c0a3dd18634b54f3fe87046347afed86ce626dd3cea2c57f972dc2d54d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.GeneralLowerBound",
+          "path": "GeneralUniformTuran/Palettes/GeneralLowerBound.lean",
+          "sha256": "5eb152b6123ef73b1b610a57948428e9cebcdbd68d26dc4bec9a0c3e51041259"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ScopedPatterns",
+          "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+          "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+          "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+          "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.Regularity.Telescoping",
+        "UniformTuran.TupleKernel"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ConditionalUniformHosts"
+      ],
+      "local_module_count": 26,
+      "local_line_count": 5699,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCompletion",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCompletion.lean",
+          "sha256": "ffa09c1d73ba92f365ad2681831738a37a549012b07d0f96f64c2fb2dc0bbc4b"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+          "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalLowerCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalLowerCounting.lean",
+          "sha256": "2635d2c0a3dd18634b54f3fe87046347afed86ce626dd3cea2c57f972dc2d54d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceBridge",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceBridge.lean",
+          "sha256": "d1368554f36fc599c9abc2537a6d5000c3ecd0a29bd2902b8c00dc6e02ef1ef3"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceGeometry",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceGeometry.lean",
+          "sha256": "d327cbde9f358aa10dcedfeb4b26b6e7e99b3654fdf2ead987dd1e29dea8da9e"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceRandom",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceRandom.lean",
+          "sha256": "a4f28463f23f99fd07d335e63f77c13f74d3d267c739b62a56400bf3c300f622"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformHosts",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformHosts.lean",
+          "sha256": "bc78477f72937da660f51660a0cfbb66b79c738a42d7e9874413df4921ef7de1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformRandomLower",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformRandomLower.lean",
+          "sha256": "46a16af5319881ef1f60b0deed13dbe56fa2bcfba51685a1bb9dbea1891dbe7f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformThreshold",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformThreshold.lean",
+          "sha256": "33c386ec254208fefc27a4076acc0f6c44057125ac0167d9235a13b5402dbaea"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ScopedPatterns",
+          "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+          "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+          "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+          "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WholeConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/WholeConditionalCounting.lean",
+          "sha256": "73630008bf894d77199edbfecaa60c623b35d62e3071e14ed2933d8ba942dff4"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.Regularity.Telescoping",
+        "UniformTuran.TupleKernel"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ExtractionComplexBridge"
+      ],
+      "local_module_count": 22,
+      "local_line_count": 5626,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CapacityGap",
+          "path": "GeneralUniformTuran/Palettes/CapacityGap.lean",
+          "sha256": "69aa7e42c433893bd3bfa1ca9294351a3334a6327d770e17dd03ce685901ad88"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexColorCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexColorCounting.lean",
+          "sha256": "9d1538a55753fd961089be80c04e5d031b15e6fbcb354a46eea091eb119fab06"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexTopCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexTopCounting.lean",
+          "sha256": "4e604d8d8f37298e3c3e1cc678a6d8cfc1669d342b33e7b16f001d9cdefa3bd8"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionClusterTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionClusterTests.lean",
+          "sha256": "0c69551a25ac07ac5f69b143431d83fe305119df9e98381fc6c1ae14b6bbebc4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexBridge.lean",
+          "sha256": "ab2c6f887506a7d7e34bd1eb7c5323ba9caf09471e18880eb08819846df07af4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexReindex",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexReindex.lean",
+          "sha256": "4a39f21cb418beceb8f86b26dd5322d20d2c6f9d9c4f62db16acf00a3d747b21"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupport.lean",
+          "sha256": "ee0b85d742b04ce576aaf5f9a0d184597954ebbfe49b7100c198df93c3ab216f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionDeficit",
+          "path": "GeneralUniformTuran/Palettes/ExtractionDeficit.lean",
+          "sha256": "32050bc5cb68afac9e4dcd7e871eb1b67a55fa6c5e97b3e3cdf2c82248f4b12a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionProductLaw",
+          "path": "GeneralUniformTuran/Palettes/ExtractionProductLaw.lean",
+          "sha256": "61a409b8025b3560481b512eccdd0881345ca26efbf4cc3b4947b9c5029411ca"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionRamsey",
+          "path": "GeneralUniformTuran/Palettes/ExtractionRamsey.lean",
+          "sha256": "f4aa6b374d13edc03493e294f043466d5360daf6db28dfe79c6aef000a012c5a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSupportedTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSupportedTests.lean",
+          "sha256": "e8ed4903c7728df99df5fdeffac52fa8682cf4d363bc112912bab7430de465b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionTests.lean",
+          "sha256": "ca30ded57f80a2cd110e1561b84253977b5341321eefcda69071f0bbcb2ec839"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionUpperTest",
+          "path": "GeneralUniformTuran/Palettes/ExtractionUpperTest.lean",
+          "sha256": "57492d3da94862edab094f58be6484647f6c4e399dca5990713a635baebedb1f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Lattice",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.FiniteRamsey",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.Concentration",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Regularity.AddressTopCells",
+        "UniformTuran.Regularity.CliqueCounting",
+        "UniformTuran.Regularity.EmbeddingTheorem",
+        "UniformTuran.Regularity.RegularityTransport",
+        "UniformTuran.StrongRegularity.InductionStatement",
+        "UniformTuran.StrongRegularity.PartitionState",
+        "UniformTuran.UniformInduced"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ExtractionComplexFinite"
+      ],
+      "local_module_count": 35,
+      "local_line_count": 7790,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CapacityGap",
+          "path": "GeneralUniformTuran/Palettes/CapacityGap.lean",
+          "sha256": "69aa7e42c433893bd3bfa1ca9294351a3334a6327d770e17dd03ce685901ad88"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexColorCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexColorCounting.lean",
+          "sha256": "9d1538a55753fd961089be80c04e5d031b15e6fbcb354a46eea091eb119fab06"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexTopCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexTopCounting.lean",
+          "sha256": "4e604d8d8f37298e3c3e1cc678a6d8cfc1669d342b33e7b16f001d9cdefa3bd8"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionBadPairs",
+          "path": "GeneralUniformTuran/Palettes/ExtractionBadPairs.lean",
+          "sha256": "940359409fb122893df280bf2b0954dea04cf853b4a9919e10fd99ef136dd5e0"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionClusterTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionClusterTests.lean",
+          "sha256": "0c69551a25ac07ac5f69b143431d83fe305119df9e98381fc6c1ae14b6bbebc4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexBridge.lean",
+          "sha256": "ab2c6f887506a7d7e34bd1eb7c5323ba9caf09471e18880eb08819846df07af4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexFinite",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexFinite.lean",
+          "sha256": "ba39d47f77ec4a18cf063a7c04ec7ba8062469e922f03bebb401874b860ac43d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexHost",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexHost.lean",
+          "sha256": "827f5278adede19211e0ef50d0a978ce8a2473a330271b20492153e90ddbd320"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMarginals",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMarginals.lean",
+          "sha256": "2d483ccb2a8e2a159ccb29a207795a929bd05bb2a38db8e9b053607fb3aa4220"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMass",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMass.lean",
+          "sha256": "f48b7006c4d3c286c2b0094561cd17e415d6c613fcea369758b4d2ed9392d317"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexOrder",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexOrder.lean",
+          "sha256": "1d66b81efaf46c53bb23c46979b1d7233a40e67effb5e933cd94e7517340f458"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexRegularity.lean",
+          "sha256": "e88d5d972a934edcb4be6ca16f472a72c175848923038e648d07c4f35a9324b1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexReindex",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexReindex.lean",
+          "sha256": "4a39f21cb418beceb8f86b26dd5322d20d2c6f9d9c4f62db16acf00a3d747b21"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSelection",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSelection.lean",
+          "sha256": "4e4437deeb1b4b92a8f114242c0f9dc3d36ebf02c7ad4ae088e94f6ec7f5baa7"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupport.lean",
+          "sha256": "ee0b85d742b04ce576aaf5f9a0d184597954ebbfe49b7100c198df93c3ab216f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupportTransport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupportTransport.lean",
+          "sha256": "a8b49982d5ea52ca00980d962d439f1e60ffbaf34e8ec829157bd158c6e3fcab"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionDeficit",
+          "path": "GeneralUniformTuran/Palettes/ExtractionDeficit.lean",
+          "sha256": "32050bc5cb68afac9e4dcd7e871eb1b67a55fa6c5e97b3e3cdf2c82248f4b12a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphRegularity.lean",
+          "sha256": "6c2ef4d452298be2d5391a4c1920c8203e7a83d1b7d5750c8f54aa3a600fdcd6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionOrderedPartition",
+          "path": "GeneralUniformTuran/Palettes/ExtractionOrderedPartition.lean",
+          "sha256": "9af627b993420fabe91a714945102431cd6e1c308b7449317fa869547b4007e6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionProductLaw",
+          "path": "GeneralUniformTuran/Palettes/ExtractionProductLaw.lean",
+          "sha256": "61a409b8025b3560481b512eccdd0881345ca26efbf4cc3b4947b9c5029411ca"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionRamsey",
+          "path": "GeneralUniformTuran/Palettes/ExtractionRamsey.lean",
+          "sha256": "f4aa6b374d13edc03493e294f043466d5360daf6db28dfe79c6aef000a012c5a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSize",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSize.lean",
+          "sha256": "24e579289ec74ccef2bb1702cbb832f685196b24e51f86857ed212bac71197f4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSupportedTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSupportedTests.lean",
+          "sha256": "e8ed4903c7728df99df5fdeffac52fa8682cf4d363bc112912bab7430de465b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionTests.lean",
+          "sha256": "ca30ded57f80a2cd110e1561b84253977b5341321eefcda69071f0bbcb2ec839"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionUpperTest",
+          "path": "GeneralUniformTuran/Palettes/ExtractionUpperTest.lean",
+          "sha256": "57492d3da94862edab094f58be6484647f6c4e399dca5990713a635baebedb1f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedColoring",
+          "path": "GeneralUniformTuran/Palettes/OrderedColoring.lean",
+          "sha256": "97755942b0ef77bfb14dbf40878a8e3d0b8776cabd99d952d10793d9da9f374d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Lattice",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.FiniteRamsey",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.Concentration",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Regularity.AddressCounting",
+        "UniformTuran.Regularity.AddressSelection",
+        "UniformTuran.Regularity.AddressTopCells",
+        "UniformTuran.Regularity.CliqueCounting",
+        "UniformTuran.Regularity.EmbeddingTheorem",
+        "UniformTuran.Regularity.RegularityTransport",
+        "UniformTuran.StrongRegularity.CrossingVolume",
+        "UniformTuran.StrongRegularity.GraphBaseCase",
+        "UniformTuran.StrongRegularity.InductionStatement",
+        "UniformTuran.StrongRegularity.PartitionState",
+        "UniformTuran.StrongRegularity.RegularityConstruction",
+        "UniformTuran.StrongRegularity.VertexStates",
+        "UniformTuran.UniformInduced"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ComplexRealization"
+      ],
+      "local_module_count": 46,
+      "local_line_count": 10046,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CapacityGap",
+          "path": "GeneralUniformTuran/Palettes/CapacityGap.lean",
+          "sha256": "69aa7e42c433893bd3bfa1ca9294351a3334a6327d770e17dd03ce685901ad88"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexColorCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexColorCounting.lean",
+          "sha256": "9d1538a55753fd961089be80c04e5d031b15e6fbcb354a46eea091eb119fab06"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexRealization",
+          "path": "GeneralUniformTuran/Palettes/ComplexRealization.lean",
+          "sha256": "2df166092d69a7c024cb47318496b255a4006fa08fe058998fd90b68cbc77779"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexTopCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexTopCounting.lean",
+          "sha256": "4e604d8d8f37298e3c3e1cc678a6d8cfc1669d342b33e7b16f001d9cdefa3bd8"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+          "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalLowerCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalLowerCounting.lean",
+          "sha256": "2635d2c0a3dd18634b54f3fe87046347afed86ce626dd3cea2c57f972dc2d54d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionBadPairs",
+          "path": "GeneralUniformTuran/Palettes/ExtractionBadPairs.lean",
+          "sha256": "940359409fb122893df280bf2b0954dea04cf853b4a9919e10fd99ef136dd5e0"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionClusterTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionClusterTests.lean",
+          "sha256": "0c69551a25ac07ac5f69b143431d83fe305119df9e98381fc6c1ae14b6bbebc4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexBridge.lean",
+          "sha256": "ab2c6f887506a7d7e34bd1eb7c5323ba9caf09471e18880eb08819846df07af4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexFinite",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexFinite.lean",
+          "sha256": "ba39d47f77ec4a18cf063a7c04ec7ba8062469e922f03bebb401874b860ac43d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexHost",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexHost.lean",
+          "sha256": "827f5278adede19211e0ef50d0a978ce8a2473a330271b20492153e90ddbd320"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMarginals",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMarginals.lean",
+          "sha256": "2d483ccb2a8e2a159ccb29a207795a929bd05bb2a38db8e9b053607fb3aa4220"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMass",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMass.lean",
+          "sha256": "f48b7006c4d3c286c2b0094561cd17e415d6c613fcea369758b4d2ed9392d317"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexOrder",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexOrder.lean",
+          "sha256": "1d66b81efaf46c53bb23c46979b1d7233a40e67effb5e933cd94e7517340f458"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexRegularity.lean",
+          "sha256": "e88d5d972a934edcb4be6ca16f472a72c175848923038e648d07c4f35a9324b1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexReindex",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexReindex.lean",
+          "sha256": "4a39f21cb418beceb8f86b26dd5322d20d2c6f9d9c4f62db16acf00a3d747b21"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSelection",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSelection.lean",
+          "sha256": "4e4437deeb1b4b92a8f114242c0f9dc3d36ebf02c7ad4ae088e94f6ec7f5baa7"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupport.lean",
+          "sha256": "ee0b85d742b04ce576aaf5f9a0d184597954ebbfe49b7100c198df93c3ab216f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupportTransport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupportTransport.lean",
+          "sha256": "a8b49982d5ea52ca00980d962d439f1e60ffbaf34e8ec829157bd158c6e3fcab"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionDeficit",
+          "path": "GeneralUniformTuran/Palettes/ExtractionDeficit.lean",
+          "sha256": "32050bc5cb68afac9e4dcd7e871eb1b67a55fa6c5e97b3e3cdf2c82248f4b12a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphRegularity.lean",
+          "sha256": "6c2ef4d452298be2d5391a4c1920c8203e7a83d1b7d5750c8f54aa3a600fdcd6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionOrderedPartition",
+          "path": "GeneralUniformTuran/Palettes/ExtractionOrderedPartition.lean",
+          "sha256": "9af627b993420fabe91a714945102431cd6e1c308b7449317fa869547b4007e6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionProductLaw",
+          "path": "GeneralUniformTuran/Palettes/ExtractionProductLaw.lean",
+          "sha256": "61a409b8025b3560481b512eccdd0881345ca26efbf4cc3b4947b9c5029411ca"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionRamsey",
+          "path": "GeneralUniformTuran/Palettes/ExtractionRamsey.lean",
+          "sha256": "f4aa6b374d13edc03493e294f043466d5360daf6db28dfe79c6aef000a012c5a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSize",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSize.lean",
+          "sha256": "24e579289ec74ccef2bb1702cbb832f685196b24e51f86857ed212bac71197f4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSupportedTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSupportedTests.lean",
+          "sha256": "e8ed4903c7728df99df5fdeffac52fa8682cf4d363bc112912bab7430de465b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionTests.lean",
+          "sha256": "ca30ded57f80a2cd110e1561b84253977b5341321eefcda69071f0bbcb2ec839"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionUpperTest",
+          "path": "GeneralUniformTuran/Palettes/ExtractionUpperTest.lean",
+          "sha256": "57492d3da94862edab094f58be6484647f6c4e399dca5990713a635baebedb1f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.GeneralLowerBound",
+          "path": "GeneralUniformTuran/Palettes/GeneralLowerBound.lean",
+          "sha256": "5eb152b6123ef73b1b610a57948428e9cebcdbd68d26dc4bec9a0c3e51041259"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedColoring",
+          "path": "GeneralUniformTuran/Palettes/OrderedColoring.lean",
+          "sha256": "97755942b0ef77bfb14dbf40878a8e3d0b8776cabd99d952d10793d9da9f374d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ScopedPatterns",
+          "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+          "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+          "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+          "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Lattice",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.FiniteRamsey",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.Concentration",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.Regularity.AddressCounting",
+        "UniformTuran.Regularity.AddressSelection",
+        "UniformTuran.Regularity.AddressTopCells",
+        "UniformTuran.Regularity.CliqueCounting",
+        "UniformTuran.Regularity.EmbeddingTheorem",
+        "UniformTuran.Regularity.RegularityTransport",
+        "UniformTuran.Regularity.Telescoping",
+        "UniformTuran.StrongRegularity.CrossingVolume",
+        "UniformTuran.StrongRegularity.GraphBaseCase",
+        "UniformTuran.StrongRegularity.InductionStatement",
+        "UniformTuran.StrongRegularity.PartitionState",
+        "UniformTuran.StrongRegularity.RegularityConstruction",
+        "UniformTuran.StrongRegularity.VertexStates",
+        "UniformTuran.TupleKernel",
+        "UniformTuran.UniformInduced"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Foundations.StrongRemovalProfileFacePalette"
+      ],
+      "local_module_count": 10,
+      "local_line_count": 1397,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.AdmissibleClosure",
+          "path": "GeneralUniformTuran/Foundations/AdmissibleClosure.lean",
+          "sha256": "a21b9ecd31061c27b5faed55fe9dc0af8c723eab726827f68ea3226031bec80b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.EditStability",
+          "path": "GeneralUniformTuran/Foundations/EditStability.lean",
+          "sha256": "654c12293ee1ec47c1a436fe088d66dd9e966185e0a52d30736a35a07083b44a"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.FiniteApproximation",
+          "path": "GeneralUniformTuran/Foundations/FiniteApproximation.lean",
+          "sha256": "d058143d0a04522ebb81aa80e5885245fc7be37067a8f8eeed227de1d2062346"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.RemovalImplication",
+          "path": "GeneralUniformTuran/Foundations/RemovalImplication.lean",
+          "sha256": "cd50a5ba3e8ba9bac0365629c0e75ae37220c55a90eb707ceb8e209ab9202ca4"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfile",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfile.lean",
+          "sha256": "9ac96622fbb0df31437890a2182a577ebba15c677719a3c0cb5a9ca7fe12e0f6"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfileFacePalette",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfileFacePalette.lean",
+          "sha256": "d2bfaf607337b0976e3d4c991ba4a38f1e1d02e8d6bb8d10505e2013e1120a33"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfileGeometry",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfileGeometry.lean",
+          "sha256": "7239090ea4a255e0a2e44e3c7fbb2ed22b686a3d137c6a620f46ccc2ae9882f1"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Set.Finite.Lattice",
+        "Mathlib.Topology.Instances.Real.Lemmas",
+        "Mathlib.Topology.Order.MonotoneConvergence",
+        "SingletonTransfer.Palette.FaceRealization",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.Regularity.AddressSystem",
+        "UniformTuran.TupleKernel"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Foundations.StrongRemovalLiftingRepresentatives"
+      ],
+      "local_module_count": 79,
+      "local_line_count": 14945,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayerGap",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayerGap.lean",
+          "sha256": "22d0f2540eec496e9b9280e82b142ab411b14d04a16514f5d1df3acbdcf72836"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.AdmissibleClosure",
+          "path": "GeneralUniformTuran/Foundations/AdmissibleClosure.lean",
+          "sha256": "a21b9ecd31061c27b5faed55fe9dc0af8c723eab726827f68ea3226031bec80b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.EditStability",
+          "path": "GeneralUniformTuran/Foundations/EditStability.lean",
+          "sha256": "654c12293ee1ec47c1a436fe088d66dd9e966185e0a52d30736a35a07083b44a"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.FiniteApproximation",
+          "path": "GeneralUniformTuran/Foundations/FiniteApproximation.lean",
+          "sha256": "d058143d0a04522ebb81aa80e5885245fc7be37067a8f8eeed227de1d2062346"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.RemovalImplication",
+          "path": "GeneralUniformTuran/Foundations/RemovalImplication.lean",
+          "sha256": "cd50a5ba3e8ba9bac0365629c0e75ae37220c55a90eb707ceb8e209ab9202ca4"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalLiftingLabels",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalLiftingLabels.lean",
+          "sha256": "972d203271d97a34435eb2263882ba2eb195f259bdf9e69ea79bdea6011e6db7"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalLiftingNonempty",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalLiftingNonempty.lean",
+          "sha256": "bb4ae24e1c8dcb0c5fdac6f8ea68c6d7818605fdee381e7cc2f8ba13995c08d6"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalLiftingRegularity",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalLiftingRegularity.lean",
+          "sha256": "2d0f5044ab3cae1ebc80cbb292505d0d35018876b2c3df47119c8d67d8ce36d6"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalLiftingRepresentatives",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalLiftingRepresentatives.lean",
+          "sha256": "b64231d9103b0bbc5f86b8b30f905a87cf54c44a51d7af4a2dcd7f6440955279"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalLiftingTop",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalLiftingTop.lean",
+          "sha256": "c81da1129243147a0833bc3f639469b8058dff5c76a086065cb30ef8a71948bc"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfile",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfile.lean",
+          "sha256": "9ac96622fbb0df31437890a2182a577ebba15c677719a3c0cb5a9ca7fe12e0f6"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfileCells",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfileCells.lean",
+          "sha256": "89edb4fcc0c9d0693eaa9b725a05537bff8e8697f0ca16eaccee2d70926d010a"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfileFacePalette",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfileFacePalette.lean",
+          "sha256": "d2bfaf607337b0976e3d4c991ba4a38f1e1d02e8d6bb8d10505e2013e1120a33"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.StrongRemovalProfileGeometry",
+          "path": "GeneralUniformTuran/Foundations/StrongRemovalProfileGeometry.lean",
+          "sha256": "7239090ea4a255e0a2e44e3c7fbb2ed22b686a3d137c6a620f46ccc2ae9882f1"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.BoundedProjective",
+          "path": "GeneralUniformTuran/Palettes/BoundedProjective.lean",
+          "sha256": "c4c82e22e44290a6c01f29f1b6d851e1c2b8fc071ed2165afc28de2a428c9f55"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CapacityGap",
+          "path": "GeneralUniformTuran/Palettes/CapacityGap.lean",
+          "sha256": "69aa7e42c433893bd3bfa1ca9294351a3334a6327d770e17dd03ce685901ad88"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexColorCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexColorCounting.lean",
+          "sha256": "9d1538a55753fd961089be80c04e5d031b15e6fbcb354a46eea091eb119fab06"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexLayerSpecialCases",
+          "path": "GeneralUniformTuran/Palettes/ComplexLayerSpecialCases.lean",
+          "sha256": "6d2294abeb51fbf8b4a959804f81445d92689f5bc89c188416068f96c7f5e0ea"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexRealization",
+          "path": "GeneralUniformTuran/Palettes/ComplexRealization.lean",
+          "sha256": "2df166092d69a7c024cb47318496b255a4006fa08fe058998fd90b68cbc77779"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexTopCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexTopCounting.lean",
+          "sha256": "4e604d8d8f37298e3c3e1cc678a6d8cfc1669d342b33e7b16f001d9cdefa3bd8"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+          "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalLowerCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalLowerCounting.lean",
+          "sha256": "2635d2c0a3dd18634b54f3fe87046347afed86ce626dd3cea2c57f972dc2d54d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CoordinateEquiv",
+          "path": "GeneralUniformTuran/Palettes/CoordinateEquiv.lean",
+          "sha256": "5f0ddc358a35307d08bcbc11258a667fabec6b9dd826c4d270305346ddcacec4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionAvoidance",
+          "path": "GeneralUniformTuran/Palettes/ExtractionAvoidance.lean",
+          "sha256": "6e0e0c23aa11977701bf98835661ba7ed4cf362e6167183b2d7141fc72849ee7"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionBadPairs",
+          "path": "GeneralUniformTuran/Palettes/ExtractionBadPairs.lean",
+          "sha256": "940359409fb122893df280bf2b0954dea04cf853b4a9919e10fd99ef136dd5e0"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionClusterTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionClusterTests.lean",
+          "sha256": "0c69551a25ac07ac5f69b143431d83fe305119df9e98381fc6c1ae14b6bbebc4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexBridge.lean",
+          "sha256": "ab2c6f887506a7d7e34bd1eb7c5323ba9caf09471e18880eb08819846df07af4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexFinite",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexFinite.lean",
+          "sha256": "ba39d47f77ec4a18cf063a7c04ec7ba8062469e922f03bebb401874b860ac43d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexHost",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexHost.lean",
+          "sha256": "827f5278adede19211e0ef50d0a978ce8a2473a330271b20492153e90ddbd320"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMarginals",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMarginals.lean",
+          "sha256": "2d483ccb2a8e2a159ccb29a207795a929bd05bb2a38db8e9b053607fb3aa4220"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMass",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMass.lean",
+          "sha256": "f48b7006c4d3c286c2b0094561cd17e415d6c613fcea369758b4d2ed9392d317"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexOrder",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexOrder.lean",
+          "sha256": "1d66b81efaf46c53bb23c46979b1d7233a40e67effb5e933cd94e7517340f458"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexRegularity.lean",
+          "sha256": "e88d5d972a934edcb4be6ca16f472a72c175848923038e648d07c4f35a9324b1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexReindex",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexReindex.lean",
+          "sha256": "4a39f21cb418beceb8f86b26dd5322d20d2c6f9d9c4f62db16acf00a3d747b21"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSelection",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSelection.lean",
+          "sha256": "4e4437deeb1b4b92a8f114242c0f9dc3d36ebf02c7ad4ae088e94f6ec7f5baa7"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupport.lean",
+          "sha256": "ee0b85d742b04ce576aaf5f9a0d184597954ebbfe49b7100c198df93c3ab216f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupportTransport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupportTransport.lean",
+          "sha256": "a8b49982d5ea52ca00980d962d439f1e60ffbaf34e8ec829157bd158c6e3fcab"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionDeficit",
+          "path": "GeneralUniformTuran/Palettes/ExtractionDeficit.lean",
+          "sha256": "32050bc5cb68afac9e4dcd7e871eb1b67a55fa6c5e97b3e3cdf2c82248f4b12a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphCounting",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphCounting.lean",
+          "sha256": "26ce66a7fdf8e101bf649286aa2bf10d381273fbeefc9d3cc928902102bc78b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphFinite",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphFinite.lean",
+          "sha256": "6e16bf39e5878217c69c5975c7ab4a892dafe48b166551b46effd2d8a8d4b331"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphRegularity.lean",
+          "sha256": "6c2ef4d452298be2d5391a4c1920c8203e7a83d1b7d5750c8f54aa3a600fdcd6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphSelection",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphSelection.lean",
+          "sha256": "bb355d2aaebebcf4b11a6f6db631f20f547dc637fcec708ce2010ef69fed042a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionOrderedPartition",
+          "path": "GeneralUniformTuran/Palettes/ExtractionOrderedPartition.lean",
+          "sha256": "9af627b993420fabe91a714945102431cd6e1c308b7449317fa869547b4007e6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionPairBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionPairBridge.lean",
+          "sha256": "13e44fe6e8b2811ba47659550c1ddfef6cdcae2bcc1b1207955cec218d885ee1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionProductLaw",
+          "path": "GeneralUniformTuran/Palettes/ExtractionProductLaw.lean",
+          "sha256": "61a409b8025b3560481b512eccdd0881345ca26efbf4cc3b4947b9c5029411ca"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionRamsey",
+          "path": "GeneralUniformTuran/Palettes/ExtractionRamsey.lean",
+          "sha256": "f4aa6b374d13edc03493e294f043466d5360daf6db28dfe79c6aef000a012c5a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSize",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSize.lean",
+          "sha256": "24e579289ec74ccef2bb1702cbb832f685196b24e51f86857ed212bac71197f4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSupportedTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSupportedTests.lean",
+          "sha256": "e8ed4903c7728df99df5fdeffac52fa8682cf4d363bc112912bab7430de465b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionTests.lean",
+          "sha256": "ca30ded57f80a2cd110e1561b84253977b5341321eefcda69071f0bbcb2ec839"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionUpperTest",
+          "path": "GeneralUniformTuran/Palettes/ExtractionUpperTest.lean",
+          "sha256": "57492d3da94862edab094f58be6484647f6c4e399dca5990713a635baebedb1f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.GeneralLowerBound",
+          "path": "GeneralUniformTuran/Palettes/GeneralLowerBound.lean",
+          "sha256": "5eb152b6123ef73b1b610a57948428e9cebcdbd68d26dc4bec9a0c3e51041259"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.GraphRealization",
+          "path": "GeneralUniformTuran/Palettes/GraphRealization.lean",
+          "sha256": "19e22a662c5dc72e09a59b7b7ccc4610e696fbcc391f0480bffc0f2334869351"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.GraphSpecialCases",
+          "path": "GeneralUniformTuran/Palettes/GraphSpecialCases.lean",
+          "sha256": "f6fe3945a8994cd8ec2a0a878cf616ef96debd03805575174e6f0fa0acdbae17"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.HighestLayerThreshold",
+          "path": "GeneralUniformTuran/Palettes/HighestLayerThreshold.lean",
+          "sha256": "a3e8541cbbfa2c4e9f9e69291176551fc92a1be1af1b37a602b5ef23a101bfad"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedColoring",
+          "path": "GeneralUniformTuran/Palettes/OrderedColoring.lean",
+          "sha256": "97755942b0ef77bfb14dbf40878a8e3d0b8776cabd99d952d10793d9da9f374d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PaletteCharacterizationBridge",
+          "path": "GeneralUniformTuran/Palettes/PaletteCharacterizationBridge.lean",
+          "sha256": "090113f3872d73841fe4a5b58a5d5afa1b97cb84233020dfca714580036ae87b"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PaletteReversal",
+          "path": "GeneralUniformTuran/Palettes/PaletteReversal.lean",
+          "sha256": "52f191db7b408cd1b9c7eb691696d9bfc2a742e9387ba1c55bbeb02637b26f58"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PaletteSeparationBridge",
+          "path": "GeneralUniformTuran/Palettes/PaletteSeparationBridge.lean",
+          "sha256": "b56b0c97534ccc53249ba83de1484d0bc3abc14d5745205ed1e1383007df7e45"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PaletteSeparationFaces",
+          "path": "GeneralUniformTuran/Palettes/PaletteSeparationFaces.lean",
+          "sha256": "643141b260cc6eeacbe9a91cc864a02c0bcfd0f7237adb2ee92c94377603485e"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PaletteTestability",
+          "path": "GeneralUniformTuran/Palettes/PaletteTestability.lean",
+          "sha256": "8366cfac408f010364897ac39ae89b8d8de41864c29a0b1376408b0d37f8e50d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Projective",
+          "path": "GeneralUniformTuran/Palettes/Projective.lean",
+          "sha256": "70d35e2de484e27f0c0f1269c0d7e8cd9ea2c6b11d8e52b3238dbb6e66000edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Rainbow",
+          "path": "GeneralUniformTuran/Palettes/Rainbow.lean",
+          "sha256": "656dab38406896cc5a6a071f6a08e26ce079692724446eb83a8f874604050155"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RepeatedTuple",
+          "path": "GeneralUniformTuran/Palettes/RepeatedTuple.lean",
+          "sha256": "3ee29f1bb2b7667662ee92d8f6818e7e0490e03528edcd9b617227300b20c415"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ScopedPatterns",
+          "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+          "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+          "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+          "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Fin.Rev",
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Data.Nat.Choose.Basic",
+        "Mathlib.Data.Set.Finite.Lattice",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Instances.Real.Lemmas",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Lattice",
+        "Mathlib.Topology.Order.MonotoneConvergence",
+        "SingleTuran.EndpointAMGM",
+        "SingletonTransfer.Constructions.CSPRealizedClauses",
+        "SingletonTransfer.Constructions.CSPTestability",
+        "SingletonTransfer.Density.CoordinateJoinCollision",
+        "SingletonTransfer.Density.Test",
+        "SingletonTransfer.Hypergraph.FaceRealization",
+        "SingletonTransfer.Palette.ClassCapacity",
+        "SingletonTransfer.Palette.FaceFamily",
+        "SingletonTransfer.Palette.FaceRealization",
+        "SingletonTransfer.Palette.HigherFaceIndexRealization",
+        "SingletonTransfer.Palette.HigherFaceMaps",
+        "SingletonTransfer.Ramsey.CanonicalFaces",
+        "SingletonTransfer.Ramsey.DisjointBlocks",
+        "SingletonTransfer.Regularity.BoundedFaceRealizationCounting",
+        "SingletonTransfer.Regularity.CliqueRegularityConversion",
+        "SingletonTransfer.Regularity.EquitableProfileCounts",
+        "SingletonTransfer.Regularity.HierarchyFacePalette",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.FiniteRamsey",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.Concentration",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.Regularity.AddressCounting",
+        "UniformTuran.Regularity.AddressSelection",
+        "UniformTuran.Regularity.AddressSystem",
+        "UniformTuran.Regularity.AddressTopCells",
+        "UniformTuran.Regularity.CliqueCounting",
+        "UniformTuran.Regularity.DenseCountingCore",
+        "UniformTuran.Regularity.EmbeddingTheorem",
+        "UniformTuran.Regularity.PartitionRegularity",
+        "UniformTuran.Regularity.RegularityTransport",
+        "UniformTuran.Regularity.Telescoping",
+        "UniformTuran.Regularity.TupleComplex",
+        "UniformTuran.StrongRegularity.CrossingVolume",
+        "UniformTuran.StrongRegularity.GraphBaseCase",
+        "UniformTuran.StrongRegularity.InductionStatement",
+        "UniformTuran.StrongRegularity.PartitionState",
+        "UniformTuran.StrongRegularity.RegularityConstruction",
+        "UniformTuran.StrongRegularity.VertexStates",
+        "UniformTuran.TupleKernel",
+        "UniformTuran.UniformInduced",
+        "UniformTuran.WeakRegularity.RegularClusterSelection"
+      ]
+    },
+    {
+      "entries": [
+        "GeneralUniformTuran.Palettes.ConditionalUniformHosts",
+        "GeneralUniformTuran.Palettes.ExtractionComplexFinite"
+      ],
+      "local_module_count": 52,
+      "local_line_count": 11201,
+      "local_sources": [
+        {
+          "module": "GeneralUniformTuran.Adapters.CompleteLayer",
+          "path": "GeneralUniformTuran/Adapters/CompleteLayer.lean",
+          "sha256": "63e2735167838f85a87058b799dc90916a3e85e0fefcd5d4efee6e501daeed0d"
+        },
+        {
+          "module": "GeneralUniformTuran.Adapters.OrderedCounting",
+          "path": "GeneralUniformTuran/Adapters/OrderedCounting.lean",
+          "sha256": "3e16ceb7ad8bfd0b2831639af3ed082f9d016d94783df4a005f0170cbc38de9b"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.Density",
+          "path": "GeneralUniformTuran/Foundations/Density.lean",
+          "sha256": "6beba44818d9257b1f6acabdf67d7237156326401a721379614cf11fb86b5b78"
+        },
+        {
+          "module": "GeneralUniformTuran.Foundations.TestSystem",
+          "path": "GeneralUniformTuran/Foundations/TestSystem.lean",
+          "sha256": "17a71ba307bdf6d39ca30c2628ca14a8d3a97b388a507e6594393881001c7edc"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.CapacityGap",
+          "path": "GeneralUniformTuran/Palettes/CapacityGap.lean",
+          "sha256": "69aa7e42c433893bd3bfa1ca9294351a3334a6327d770e17dd03ce685901ad88"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexColorCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexColorCounting.lean",
+          "sha256": "9d1538a55753fd961089be80c04e5d031b15e6fbcb354a46eea091eb119fab06"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ComplexTopCounting",
+          "path": "GeneralUniformTuran/Palettes/ComplexTopCounting.lean",
+          "sha256": "4e604d8d8f37298e3c3e1cc678a6d8cfc1669d342b33e7b16f001d9cdefa3bd8"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCapacity",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCapacity.lean",
+          "sha256": "76a10bc053d2dc770c59f851b49f8421f64a21c5971071fe8d927fb961cf0dbd"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCompletion",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCompletion.lean",
+          "sha256": "ffa09c1d73ba92f365ad2681831738a37a549012b07d0f96f64c2fb2dc0bbc4b"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalCounting.lean",
+          "sha256": "accdbe28c9ba6fdf14444e5bf8b3345706491883b0465ec6bf88446fb250ea65"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalLowerCounting",
+          "path": "GeneralUniformTuran/Palettes/ConditionalLowerCounting.lean",
+          "sha256": "2635d2c0a3dd18634b54f3fe87046347afed86ce626dd3cea2c57f972dc2d54d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceBridge",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceBridge.lean",
+          "sha256": "d1368554f36fc599c9abc2537a6d5000c3ecd0a29bd2902b8c00dc6e02ef1ef3"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceGeometry",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceGeometry.lean",
+          "sha256": "d327cbde9f358aa10dcedfeb4b26b6e7e99b3654fdf2ead987dd1e29dea8da9e"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalSliceRandom",
+          "path": "GeneralUniformTuran/Palettes/ConditionalSliceRandom.lean",
+          "sha256": "a4f28463f23f99fd07d335e63f77c13f74d3d267c739b62a56400bf3c300f622"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformHosts",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformHosts.lean",
+          "sha256": "bc78477f72937da660f51660a0cfbb66b79c738a42d7e9874413df4921ef7de1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformRandomLower",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformRandomLower.lean",
+          "sha256": "46a16af5319881ef1f60b0deed13dbe56fa2bcfba51685a1bb9dbea1891dbe7f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ConditionalUniformThreshold",
+          "path": "GeneralUniformTuran/Palettes/ConditionalUniformThreshold.lean",
+          "sha256": "33c386ec254208fefc27a4076acc0f6c44057125ac0167d9235a13b5402dbaea"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionBadPairs",
+          "path": "GeneralUniformTuran/Palettes/ExtractionBadPairs.lean",
+          "sha256": "940359409fb122893df280bf2b0954dea04cf853b4a9919e10fd99ef136dd5e0"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionClusterTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionClusterTests.lean",
+          "sha256": "0c69551a25ac07ac5f69b143431d83fe305119df9e98381fc6c1ae14b6bbebc4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexBridge",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexBridge.lean",
+          "sha256": "ab2c6f887506a7d7e34bd1eb7c5323ba9caf09471e18880eb08819846df07af4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexFinite",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexFinite.lean",
+          "sha256": "ba39d47f77ec4a18cf063a7c04ec7ba8062469e922f03bebb401874b860ac43d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexHost",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexHost.lean",
+          "sha256": "827f5278adede19211e0ef50d0a978ce8a2473a330271b20492153e90ddbd320"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMarginals",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMarginals.lean",
+          "sha256": "2d483ccb2a8e2a159ccb29a207795a929bd05bb2a38db8e9b053607fb3aa4220"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexMass",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexMass.lean",
+          "sha256": "f48b7006c4d3c286c2b0094561cd17e415d6c613fcea369758b4d2ed9392d317"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexOrder",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexOrder.lean",
+          "sha256": "1d66b81efaf46c53bb23c46979b1d7233a40e67effb5e933cd94e7517340f458"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexRegularity.lean",
+          "sha256": "e88d5d972a934edcb4be6ca16f472a72c175848923038e648d07c4f35a9324b1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexReindex",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexReindex.lean",
+          "sha256": "4a39f21cb418beceb8f86b26dd5322d20d2c6f9d9c4f62db16acf00a3d747b21"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSelection",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSelection.lean",
+          "sha256": "4e4437deeb1b4b92a8f114242c0f9dc3d36ebf02c7ad4ae088e94f6ec7f5baa7"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupport.lean",
+          "sha256": "ee0b85d742b04ce576aaf5f9a0d184597954ebbfe49b7100c198df93c3ab216f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionComplexSupportTransport",
+          "path": "GeneralUniformTuran/Palettes/ExtractionComplexSupportTransport.lean",
+          "sha256": "a8b49982d5ea52ca00980d962d439f1e60ffbaf34e8ec829157bd158c6e3fcab"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionDeficit",
+          "path": "GeneralUniformTuran/Palettes/ExtractionDeficit.lean",
+          "sha256": "32050bc5cb68afac9e4dcd7e871eb1b67a55fa6c5e97b3e3cdf2c82248f4b12a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionGraphRegularity",
+          "path": "GeneralUniformTuran/Palettes/ExtractionGraphRegularity.lean",
+          "sha256": "6c2ef4d452298be2d5391a4c1920c8203e7a83d1b7d5750c8f54aa3a600fdcd6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionOrderedPartition",
+          "path": "GeneralUniformTuran/Palettes/ExtractionOrderedPartition.lean",
+          "sha256": "9af627b993420fabe91a714945102431cd6e1c308b7449317fa869547b4007e6"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionProductLaw",
+          "path": "GeneralUniformTuran/Palettes/ExtractionProductLaw.lean",
+          "sha256": "61a409b8025b3560481b512eccdd0881345ca26efbf4cc3b4947b9c5029411ca"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionRamsey",
+          "path": "GeneralUniformTuran/Palettes/ExtractionRamsey.lean",
+          "sha256": "f4aa6b374d13edc03493e294f043466d5360daf6db28dfe79c6aef000a012c5a"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSize",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSize.lean",
+          "sha256": "24e579289ec74ccef2bb1702cbb832f685196b24e51f86857ed212bac71197f4"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionSupportedTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionSupportedTests.lean",
+          "sha256": "e8ed4903c7728df99df5fdeffac52fa8682cf4d363bc112912bab7430de465b5"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionTests",
+          "path": "GeneralUniformTuran/Palettes/ExtractionTests.lean",
+          "sha256": "ca30ded57f80a2cd110e1561b84253977b5341321eefcda69071f0bbcb2ec839"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ExtractionUpperTest",
+          "path": "GeneralUniformTuran/Palettes/ExtractionUpperTest.lean",
+          "sha256": "57492d3da94862edab094f58be6484647f6c4e399dca5990713a635baebedb1f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Finite",
+          "path": "GeneralUniformTuran/Palettes/Finite.lean",
+          "sha256": "58d7c2410ae742c4f119ee3b05d63bfb6157edb1c27b89a2829ca84e8453d038"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ObservedFaces",
+          "path": "GeneralUniformTuran/Palettes/ObservedFaces.lean",
+          "sha256": "a74b22ac3dfda219ec4d6cc5ee28ca31f6bb0a1bb795deff69de2df05c7ebac1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedColoring",
+          "path": "GeneralUniformTuran/Palettes/OrderedColoring.lean",
+          "sha256": "97755942b0ef77bfb14dbf40878a8e3d0b8776cabd99d952d10793d9da9f374d"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.OrderedTuples",
+          "path": "GeneralUniformTuran/Palettes/OrderedTuples.lean",
+          "sha256": "8e198b2b5140f205a707dd19c1237c04c2306606f1f6d84f894a148385d35663"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.PermutedTests",
+          "path": "GeneralUniformTuran/Palettes/PermutedTests.lean",
+          "sha256": "21bc20d59a65acf8f4effcda0bab767dd36abbc290e905b8cb37f5eebfd4e134"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomDiscrepancy",
+          "path": "GeneralUniformTuran/Palettes/RandomDiscrepancy.lean",
+          "sha256": "564d9a2a94b47e3934492b052010eb865e78922d8e6d1c8a5c504ae0c308bde1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBound",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBound.lean",
+          "sha256": "655c90fbfed236195ab91909d10306cde4cffa1ce02e33ddc3f19cfd17f6c9b2"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.RandomLowerBoundModel",
+          "path": "GeneralUniformTuran/Palettes/RandomLowerBoundModel.lean",
+          "sha256": "ce9b3dfc91a434e6274c1f163eaa6c801e051aa68779fc4e180f472b955e4546"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.ScopedPatterns",
+          "path": "GeneralUniformTuran/Palettes/ScopedPatterns.lean",
+          "sha256": "072e844c63f25d1936d23091006aae56f2ba1470b0f24989e9efeb3dee9b74fa"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.SortedFaceSlicing",
+          "path": "GeneralUniformTuran/Palettes/SortedFaceSlicing.lean",
+          "sha256": "3c962b77e2050bb86bc63252465524448473510b2a23a43bea4eeafe452b19c1"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WeightedTests",
+          "path": "GeneralUniformTuran/Palettes/WeightedTests.lean",
+          "sha256": "5ca6ba126da22d15c35c930be04904b3fef048c92ff364262977bdc56b31eb51"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.Weights",
+          "path": "GeneralUniformTuran/Palettes/Weights.lean",
+          "sha256": "b665362c3a7c3079be70137e783b910271fcec3c1d383b6174fe0880a868bd8f"
+        },
+        {
+          "module": "GeneralUniformTuran.Palettes.WholeConditionalCounting",
+          "path": "GeneralUniformTuran/Palettes/WholeConditionalCounting.lean",
+          "sha256": "73630008bf894d77199edbfecaa60c623b35d62e3071e14ed2933d8ba942dff4"
+        }
+      ],
+      "external_imports": [
+        "Mathlib.Data.Finset.Sort",
+        "Mathlib.Data.Fintype.Perm",
+        "Mathlib.Logic.Equiv.Fin.Basic",
+        "Mathlib.Order.ConditionallyCompleteLattice.Finset",
+        "Mathlib.Topology.Algebra.Ring.Real",
+        "Mathlib.Topology.Order.Compact",
+        "Mathlib.Topology.Order.Lattice",
+        "UniformTuran.CoordinateConversionOne",
+        "UniformTuran.CoordinateDensity",
+        "UniformTuran.FiniteRamsey",
+        "UniformTuran.Main",
+        "UniformTuran.PaletteLipschitz",
+        "UniformTuran.Probability.Concentration",
+        "UniformTuran.Probability.DisjointCoordinates",
+        "UniformTuran.Probability.FiniteProducts",
+        "UniformTuran.Regularity.AddressCounting",
+        "UniformTuran.Regularity.AddressSelection",
+        "UniformTuran.Regularity.AddressTopCells",
+        "UniformTuran.Regularity.CliqueCounting",
+        "UniformTuran.Regularity.EmbeddingTheorem",
+        "UniformTuran.Regularity.RegularityTransport",
+        "UniformTuran.Regularity.Telescoping",
+        "UniformTuran.StrongRegularity.CrossingVolume",
+        "UniformTuran.StrongRegularity.GraphBaseCase",
+        "UniformTuran.StrongRegularity.InductionStatement",
+        "UniformTuran.StrongRegularity.PartitionState",
+        "UniformTuran.StrongRegularity.RegularityConstruction",
+        "UniformTuran.StrongRegularity.VertexStates",
+        "UniformTuran.TupleKernel",
+        "UniformTuran.UniformInduced"
+      ]
+    }
+  ]
+}

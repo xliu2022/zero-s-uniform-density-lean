@@ -1,0 +1,25 @@
+diff --git a/UniformTuran/Probability/FiniteProducts.lean b/UniformTuran/Probability/FiniteProducts.lean
+index f402f9a..7bb4861 100644
+--- a/UniformTuran/Probability/FiniteProducts.lean
++++ b/UniformTuran/Probability/FiniteProducts.lean
+@@ -157,7 +157,6 @@ theorem expect_pi_fin_succ {r : ℕ} {β : Fin (r + 1) → Type*}
+   rw [← (Fin.consEquiv β).sum_comp]
+   simp only [Fintype.sum_prod_type, Fin.consEquiv_apply, Fin.prod_univ_succ,
+     Fin.cons_zero, Fin.cons_succ, Finset.mul_sum, mul_assoc]
+-  rfl
+ 
+ /-- A tuple of independent samples with law `μ`. -/
+ @[expose] def iid (μ : FinLaw Ω) (n : ℕ) : FinLaw (Fin n → Ω) := pi (fun _ => μ)
+diff --git a/UniformTuran/Regularity/AddressCounting.lean b/UniformTuran/Regularity/AddressCounting.lean
+index cb913e4..14b6bac 100644
+--- a/UniformTuran/Regularity/AddressCounting.lean
++++ b/UniformTuran/Regularity/AddressCounting.lean
+@@ -146,7 +146,7 @@ theorem addressClass_nonempty_of_lowRegular {ε μ : ℝ}
+     {h : ℕ} (hh : h ≤ height) {J : Finset ι} (hJ : J.card ≤ M) (α : Address a J h) :
+     (P.addressClass hh α).Nonempty := by
+   induction h using Nat.strong_induction_on generalizing J with
+-  | h h ih =>
++  | ind h ih =>
+     by_cases hbase : h ≤ 1
+     · rw [P.addressClass_eq_univ_of_height_le_one hh hbase α]
+       exact Finset.univ_nonempty

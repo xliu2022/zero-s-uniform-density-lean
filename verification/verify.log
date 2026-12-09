@@ -1,0 +1,27 @@
+Running scripts/lake.sh env lean --version
+Running scripts/lake.sh build GeneralUniformTuran Checks
+Running scripts/lake.sh env lean Checks/ApproximateSplitting.lean
+Running scripts/lake.sh env lean Checks/AuxiliaryProductEmbedding.lean
+Running scripts/lake.sh env lean Checks/Characterization.lean
+Running scripts/lake.sh env lean Checks/CloneMerging.lean
+Running scripts/lake.sh env lean Checks/CloneSelector.lean
+Running scripts/lake.sh env lean Checks/ColoredLawCanonization.lean
+Running scripts/lake.sh env lean Checks/ColoredSelector.lean
+Running scripts/lake.sh env lean Checks/FiniteCore.lean
+Running scripts/lake.sh env lean Checks/FinitePalette.lean
+Running scripts/lake.sh env lean Checks/FiniteWalks.lean
+Running scripts/lake.sh env lean Checks/GlobalFaceProduct.lean
+Running scripts/lake.sh env lean Checks/HeadSelector.lean
+Running scripts/lake.sh env lean Checks/IntervalReplication.lean
+Running scripts/lake.sh env lean Checks/InverseSplittingStep.lean
+Running scripts/lake.sh env lean Checks/MixedRankGeometry.lean
+Running scripts/lake.sh env lean Checks/MixedRankRealization.lean
+Running scripts/lake.sh env lean Checks/NativeAddressBridge.lean
+Running scripts/lake.sh env lean Checks/NativeProductSelection.lean
+Running scripts/lake.sh env lean Checks/OrderedColoredRamsey.lean
+Running scripts/lake.sh env lean Checks/PositionSelector.lean
+Running scripts/lake.sh env lean Checks/Statements.lean
+Running scripts/lake.sh env lean Checks/SufficiencyIngredients.lean
+Running scripts/lake.sh env lean Checks/UpstreamDependencies.lean
+Running scripts/lake.sh env lean Checks/Axioms.lean
+Verification passed: 6622 audited declarations; source snapshot unchanged.

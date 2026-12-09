@@ -1,0 +1,26 @@
+module
+
+import Checks.Statements
+import Checks.ApproximateSplitting
+import Checks.FinitePalette
+import Checks.FiniteCore
+import Checks.MixedRankGeometry
+import Checks.MixedRankRealization
+import Checks.SufficiencyIngredients
+import Checks.ColoredSelector
+import Checks.FiniteWalks
+import Checks.UpstreamDependencies
+import Checks.ColoredLawCanonization
+import Checks.GlobalFaceProduct
+import Checks.IntervalReplication
+import Checks.NativeAddressBridge
+import Checks.OrderedColoredRamsey
+import Checks.CloneSelector
+import Checks.InverseSplittingStep
+import Checks.PositionSelector
+import Checks.CloneMerging
+import Checks.HeadSelector
+import Checks.AuxiliaryProductEmbedding
+import Checks.NativeProductSelection
+import Checks.Characterization
+import Checks.Axioms

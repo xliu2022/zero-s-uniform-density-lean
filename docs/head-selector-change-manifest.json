@@ -1,0 +1,32 @@
+{
+  "baseline_archive_sha256": "889b462bcd49aa7a6d9fdd343092feda49091193f2061e61c7419b5a29cd25d5",
+  "baseline_snapshot_sha256": "0e7e031289e5e6ed113b61cd2d29570f2caf175f791290caeeac9666e9b36fc8",
+  "current_snapshot_sha256": "c5dae5293f686c4ba3f88fa941a2a5707ffb15489b5374fba92ec12b9c76003c",
+  "added_files": [
+    "Checks/CloneMerging.lean",
+    "Checks/HeadSelector.lean",
+    "GeneralUniformTuran/CloneErrorBudget.lean",
+    "GeneralUniformTuran/CloneHeadGeometry.lean",
+    "GeneralUniformTuran/CloneInjectionFactor.lean",
+    "GeneralUniformTuran/CloneLawComparison.lean",
+    "GeneralUniformTuran/CloneLocalModel.lean",
+    "GeneralUniformTuran/CloneMergeEvents.lean",
+    "GeneralUniformTuran/CloneMergeInduction.lean",
+    "GeneralUniformTuran/CloneMergeStep.lean",
+    "GeneralUniformTuran/CloneMomentComparison.lean",
+    "GeneralUniformTuran/ClonePlacementModel.lean",
+    "GeneralUniformTuran/ClonePlacementSelector.lean",
+    "GeneralUniformTuran/CloneRowIndependence.lean",
+    "GeneralUniformTuran/HeadIndependentLaw.lean",
+    "GeneralUniformTuran/HeadIndependentRestriction.lean",
+    "GeneralUniformTuran/HeadProductSelector.lean",
+    "GeneralUniformTuran/HeadSelector.lean",
+    "GeneralUniformTuran/PatternCopies.lean"
+  ],
+  "changed_existing_files": [
+    "Checks.lean",
+    "GeneralUniformTuran.lean"
+  ],
+  "removed_files": [],
+  "added_lean_lines": 2464
+}

@@ -1,0 +1,69 @@
+warning: uniformTuran: repository has local changes:
+  /workspace/scratch/a0c5af976286/s_uniform_lean/.lake/packages/uniformTuran
+UniformTuran.StrongRegularity.partitionExistence (r : ℕ) (hr : 2 ≤ r) :
+  UniformTuran.StrongRegularity.PartitionExistence r
+UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular.{u_1, u_2} {ι : Type u_1} [Fintype ι]
+  [DecidableEq ι] {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {a : ℕ → ℕ}
+  {height M : ℕ} (P : UniformTuran.Regularity.LabelSystem Vertex a height) [∀ (i : ι), Nonempty (Vertex i)] {ε μ : ℝ}
+  (hreg : P.LowRegular ε) (hε : 0 ≤ ε) (hμ : μ < 1) (ha : ∀ (k : ℕ), 2 ≤ k → k ≤ height → 0 < a k)
+  (hsmall : UniformTuran.Regularity.AddressCounting.UniformSmall a M height ε μ) {h : ℕ} (hh : h ≤ height)
+  {J : Finset ι} (hJ : J.card ≤ M) (α : UniformTuran.Regularity.Address a J h) : (P.addressClass hh α).Nonempty
+UniformTuran.Regularity.LabelSystem.addressClass_card_bounds_equal.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {a : ℕ → ℕ} {height M : ℕ}
+  (P : UniformTuran.Regularity.LabelSystem Vertex a height) [∀ (i : ι), Nonempty (Vertex i)] {ε μ : ℝ}
+  (hreg : P.LowRegular ε) (hε : 0 ≤ ε) (hμ : μ < 1) (ha : ∀ (k : ℕ), 2 ≤ k → k ≤ height → 0 < a k)
+  (hsmall : UniformTuran.Regularity.AddressCounting.UniformSmall a M height ε μ) {J : Finset ι} (hJ : J.card ≤ M)
+  {h : ℕ} (hh1 : 1 ≤ h) (hh : h ≤ height) (α : UniformTuran.Regularity.Address a J h) (m : ℕ)
+  (hm : ∀ i ∈ J, Fintype.card (Vertex i) = m) :
+  (1 - μ) * ↑m ^ J.card *
+        UniformTuran.Regularity.DenseCounting.densityProduct J.card
+          (UniformTuran.Regularity.AddressCounting.labelDensity a) h ≤
+      ↑(P.addressClass hh α).card ∧
+    ↑(P.addressClass hh α).card ≤
+      (1 + μ) * ↑m ^ J.card *
+        UniformTuran.Regularity.DenseCounting.densityProduct J.card
+          (UniformTuran.Regularity.AddressCounting.labelDensity a) h
+UniformTuran.Regularity.regular_complex_host_embedding.{u_1, u_2} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {Vertex : ι → Type u_2} [(i : ι) → Fintype (Vertex i)] [(i : ι) → DecidableEq (Vertex i)] {r : ℕ}
+  [∀ (i : ι), Nonempty (Vertex i)] (F : UniformTuran.UHypergraph r ι)
+  (H : UniformTuran.UHypergraph r ((i : ι) × Vertex i)) (C : UniformTuran.Regularity.TupleCells Vertex) (hr : 2 ≤ r)
+  (hru : r ≤ Fintype.card ι) (a : ℕ → ℕ) (ha : ∀ (ℓ : ℕ), 2 ≤ ℓ → ℓ ≤ r - 1 → 0 < a ℓ)
+  (dTop : UniformTuran.Regularity.DenseCounting.ClusterFace Finset.univ → ℝ) {d₀ : ℝ} (hd₀ : 0 < d₀)
+  (hbottom : ∀ (I : Finset ι), I.card ≤ 1 → C I = Finset.univ)
+  (hlow :
+    ∀ (I : Finset ι),
+      2 ≤ I.card →
+        I.card ≤ r - 1 →
+          UniformTuran.Regularity.IsRegular (UniformTuran.Regularity.tupleHost I)
+            (UniformTuran.Regularity.boundaryGraph C I) (UniformTuran.Regularity.tupleGraph I (C I))
+            (UniformTuran.Regularity.embeddingLowTolerance (Fintype.card ι) r a)
+            (UniformTuran.Regularity.AddressCounting.labelDensity a I.card) 1)
+  (htop :
+    ∀ (S : UniformTuran.Regularity.DenseCounting.ClusterFace Finset.univ)
+      (hS : S ∈ UniformTuran.Regularity.edgeFaces F),
+      UniformTuran.Regularity.IsRegular (UniformTuran.Regularity.tupleHost ↑S)
+        (UniformTuran.Regularity.boundaryGraph C ↑S)
+        (UniformTuran.Regularity.restrictToCliques (UniformTuran.Regularity.tupleHost ↑S)
+          (UniformTuran.UHypergraph.castArity ⋯ H) (UniformTuran.Regularity.boundaryGraph C ↑S))
+        (UniformTuran.Regularity.embeddingSigma (Fintype.card ι) r d₀) (dTop S)
+        (UniformTuran.Regularity.embeddingRequiredTests (Fintype.card ι) r d₀ a))
+  (hdTop : ∀ S ∈ UniformTuran.Regularity.edgeFaces F, d₀ ≤ dTop S) : F.ContainsCopy H
+UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le.{u_1, u_2} {Ω : Type u_1} [Fintype Ω]
+  (μ : UniformTuran.Probability.FinLaw Ω) {n : ℕ} {ι : Type u_2} [Fintype ι] (hn : 0 < n) (Y : ι → Fin n → Ω → ℝ)
+  {a c : ι → ℝ} (hInd : μ.Independent fun s ω t => Y s t ω) (hMom : ∀ (s : ι), μ.SecondMomentPattern (Y s) (a s) (c s))
+  (hc0 : ∀ (s : ι), 0 ≤ c s) (hca : ∀ (s : ι), c s ≤ a s) (ha1 : ∀ (s : ι), a s ≤ 1) :
+  (μ.expect fun ω =>
+      (UniformTuran.Probability.FinLaw.diagonalAverage Y ω - UniformTuran.Probability.FinLaw.productAverage Y ω) ^ 2) ≤
+    1 / ↑n
+Combinatorics.Line.exists_of_density.{u_1} {α : Type u_1} [Fintype α] {δ : ℝ} (hδ : 0 < δ) {n : ℕ}
+  (hn : ack (4 * Fintype.card α) (Fintype.card α + ⌈1 / δ⌉₊) ≤ n) (A : Finset (Fin n → α))
+  (hAδ : δ * ↑(Fintype.card α) ^ n ≤ ↑A.card) : ∃ l, ∀ (x : α), ↑l x ∈ A
+'UniformTuran.StrongRegularity.partitionExistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformTuran.Regularity.LabelSystem.addressClass_nonempty_of_lowRegular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniformTuran.Regularity.regular_complex_host_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformTuran.Probability.FinLaw.diagonal_product_average_sq_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Combinatorics.Line.exists_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]

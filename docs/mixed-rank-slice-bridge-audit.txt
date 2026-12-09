@@ -1,0 +1,21 @@
+'GeneralUniformTuran.MixedRankSliceBridge.centeredSum_eq_slice_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralUniformTuran.MixedRankSliceBridge.completionDiscrepancy_of_centeredSums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GeneralUniformTuran.MixedRankSliceBridge.completionDiscrepancy_of_centeredSums.{u_1} {r n : ℕ} {C : Type u_1}
+  [Fintype C] [Nonempty C] (P : GeneralUniformTuran.FinitePalette (GeneralUniformTuran.ProperCoordinate r) C)
+  (S : GeneralUniformTuran.TestSystem r) (w : C → ℝ) (hw : GeneralUniformTuran.FinitePalette.IsProbabilityWeight w)
+  (color : Finset (Fin n) → C) (fallback : C) (hn : 0 < n) (ζ : ℝ)
+  (hslice :
+    ∀ (k : ℕ) (A : GeneralUniformTuran.FinitePalette.Face (k + 1) (Fin r)) (hkr : k + 1 < r)
+      (K : Finset (GeneralUniformTuran.ProperCoordinate r))
+      (y : GeneralUniformTuran.FinitePalette.FaceDiscrepancy.Outside A → Fin n)
+      (R : GeneralUniformTuran.FinitePalette.FaceDiscrepancy.OmissionTests k n),
+      |GeneralUniformTuran.FinitePalette.ConditionalUniform.centeredSum
+            (GeneralUniformTuran.FinitePalette.RandomModel.colorLaw w hw)
+            (GeneralUniformTuran.FinitePalette.ConditionalSliceGeometry.activeFaces A y)
+            (GeneralUniformTuran.MixedRankSliceGeometry.sliceCompletion P w K A hkr y fallback R) color| ≤
+        ζ * ↑n ^ (k + 1)) :
+  GeneralUniformTuran.MixedRankCounting.CompletionDiscrepancy P S w color ζ
